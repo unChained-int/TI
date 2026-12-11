@@ -7,9 +7,310 @@
     <link>https://unchained-int.github.io/TI</link>
     <description>Automatisierter Malware-Feed – neue Samples, Familien, VT-Ergebnisse, IOCs. Daten von MalwareBazaar (abuse.ch) x VirusTotal.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:15:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:48:22 +0000</lastBuildDate>
     <ttl>144</ttl>
     <atom:link href="https://unchained-int.github.io/TI/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MalwareBazaar – 11.12.2026 17:48 UTC – 100 neue Samples – 55 kritisch – Mirai</title>
+      <link>https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-12-11_17-48-UTC.md</link>
+      <description>&lt;p&gt;&lt;strong&gt;Stand:&lt;/strong&gt; 11.12.2026 17:48 UTC&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Neue Samples dieser Session:&lt;/strong&gt; 100&lt;/p&gt;
+&lt;h3&gt;Risiko-Verteilung&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;🔴 Kritisch: &lt;strong&gt;55&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;🟠 Hoch: &lt;strong&gt;16&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;🟡 Mittel: &lt;strong&gt;22&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;🟢 Niedrig: &lt;strong&gt;8&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Höchster Score:&lt;/strong&gt; 88.9/100 (cb0e36788c237fd7…)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Häufigste Familie:&lt;/strong&gt; Mirai&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Häufigster Typ:&lt;/strong&gt; ?&lt;/p&gt;
+&lt;h3&gt;VirusTotal-Ergebnisse&lt;/h3&gt;
+&lt;h4&gt;ab7e15b36ffdad5e790d…&lt;/h4&gt;
+&lt;p&gt;Erkannt: &lt;strong&gt;5/73&lt;/strong&gt; (6.9%) – &lt;em&gt;ti!AB7E15B36FFD&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Erkennende Engines (5):&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;th&gt;Engine&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;| Google&lt;/td&gt;&lt;td&gt;&lt;code&gt;Detected&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Ikarus&lt;/td&gt;&lt;td&gt;&lt;code&gt;Backdoor.Linux.Mirai&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Jiangmin&lt;/td&gt;&lt;td&gt;&lt;code&gt;TrojanDownloader.Linux.amz&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;McAfeeD&lt;/td&gt;&lt;td&gt;&lt;code&gt;ti!AB7E15B36FFD&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Microsoft 🛡️&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan:Script/Wacatac.B!ml&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;h4&gt;a6678c9b8b0cecd48ff5…&lt;/h4&gt;
+&lt;p&gt;Erkannt: &lt;strong&gt;6/73&lt;/strong&gt; (8.2%) – &lt;em&gt;Trojan/Linux.CoinMiner.ff&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Erkennende Engines (6):&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;th&gt;Engine&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;| Antiy-AVL&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan[Miner]/JS.CoinMiner.xmr&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;DrWeb&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux.BackDoor.Siggen.1146&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;ESET-NOD32&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux/Agent.BTK trojan&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Tamiza&lt;/td&gt;&lt;td&gt;&lt;code&gt;ML:Linux/Generic.T5&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Tencent&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux.Trojan.Linux.Iflw&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;huorong&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan/Linux.CoinMiner.ff&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;h4&gt;e06241a16aeac5a21848…&lt;/h4&gt;
+&lt;p&gt;Erkannt: &lt;strong&gt;15/73&lt;/strong&gt; (20.5%) – &lt;em&gt;ELF:Mirai-DDO [Trj]&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Erkennende Engines (15):&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;th&gt;Engine&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;| AVG&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Mirai-DDO [Trj]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Antiy-AVL&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan/Linux.Mirai&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Avast&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Mirai-DDO [Trj]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Avira&lt;/td&gt;&lt;td&gt;&lt;code&gt;TR/LINUX.Mirai.DDO&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Cynet&lt;/td&gt;&lt;td&gt;&lt;code&gt;Malicious (score: 99)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;ESET-NOD32&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux/Mirai.FSZ trojan&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;F-Secure&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.TR/LINUX.Mirai.DDO&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Google&lt;/td&gt;&lt;td&gt;&lt;code&gt;Detected&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Ikarus&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.MiraiTR&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Kaspersky&lt;/td&gt;&lt;td&gt;&lt;code&gt;HEUR:Backdoor.Linux.Mirai.oc&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;McAfeeD&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan:Linux/Mirai.ERC&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Microsoft 🛡️&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan:Linux/Mirai.Y!MTB&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Sangfor&lt;/td&gt;&lt;td&gt;&lt;code&gt;Suspicious.Linux.Save.a&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Tamiza&lt;/td&gt;&lt;td&gt;&lt;code&gt;Backdoor:Linux/Gafgyt.B&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;huorong&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan/Linux.Mirai.oa&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;h4&gt;1803de04ea901efc40e9…&lt;/h4&gt;
+&lt;p&gt;Erkannt: &lt;strong&gt;20/73&lt;/strong&gt; (27.4%) – &lt;em&gt;ELF:Mirai-CVH [Trj]&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Erkennende Engines (20):&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;th&gt;Engine&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;| AVG&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Mirai-CVH [Trj]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Antiy-AVL&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan[Backdoor]/Linux.Mirai&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Avast&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Mirai-CVH [Trj]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Avast-Mobile&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Mirai-CVH [Trj]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Avira&lt;/td&gt;&lt;td&gt;&lt;code&gt;TR/LINUX.Mirai.CVH&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Cynet&lt;/td&gt;&lt;td&gt;&lt;code&gt;Malicious (score: 99)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;ESET-NOD32&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux/Mirai.FSZ trojan&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;F-Secure&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.TR/LINUX.Mirai.CVH&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Google&lt;/td&gt;&lt;td&gt;&lt;code&gt;Detected&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Ikarus&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.Mirai&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Kaspersky&lt;/td&gt;&lt;td&gt;&lt;code&gt;HEUR:Backdoor.Linux.Mirai.oc&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Lionic&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.ELF.Mirai.4!c&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;McAfeeD&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan:Linux/Mirai.ERC&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Microsoft 🛡️&lt;/td&gt;&lt;td&gt;&lt;code&gt;Backdoor:Linux/Mirai.AR!MTB&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Sangfor&lt;/td&gt;&lt;td&gt;&lt;code&gt;Suspicious.Linux.Save.a&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Sophos&lt;/td&gt;&lt;td&gt;&lt;code&gt;Mal/Generic-S&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Tamiza&lt;/td&gt;&lt;td&gt;&lt;code&gt;Backdoor:Linux/Gafgyt.B&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Tencent&lt;/td&gt;&lt;td&gt;&lt;code&gt;Backdoor.Linux.Mirai.ck&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Varist&lt;/td&gt;&lt;td&gt;&lt;code&gt;E32/Mirai.AT.gen!Eldorado&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;huorong&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan/Linux.Mirai.oa&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;h4&gt;dca3fbe174b1693ef8f5…&lt;/h4&gt;
+&lt;p&gt;Erkannt: &lt;strong&gt;20/73&lt;/strong&gt; (27.4%) – &lt;em&gt;Riskware.Win32.ConnectWise.1!c&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Erkennende Engines (25):&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;th&gt;Engine&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;| Cylance&lt;/td&gt;&lt;td&gt;&lt;code&gt;Unsafe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;DeepInstinct&lt;/td&gt;&lt;td&gt;&lt;code&gt;MALICIOUS&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;DrWeb&lt;/td&gt;&lt;td&gt;&lt;code&gt;Program.RemoteAdmin.975&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;ESET-NOD32&lt;/td&gt;&lt;td&gt;&lt;code&gt;Win32/RemoteAdmin.ConnectWiseControl.Q potentially unsafe application&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Google&lt;/td&gt;&lt;td&gt;&lt;code&gt;Detected&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Jiangmin&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Agent.edgo&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Kaspersky&lt;/td&gt;&lt;td&gt;&lt;code&gt;not-a-virus:HEUR:RemoteAdmin.Win32.ConnectWise.gen&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Kingsoft&lt;/td&gt;&lt;td&gt;&lt;code&gt;Win32.HACKTOOL.RemoteAdmin.v&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Lionic&lt;/td&gt;&lt;td&gt;&lt;code&gt;Riskware.Win32.ConnectWise.1!c&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Microsoft 🛡️&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan:Win32/Qwexlafiba!rfn&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;NANO-Antivirus&lt;/td&gt;&lt;td&gt;&lt;code&gt;Riskware.Win32.RemoteAdmin.ljylbz&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Rising&lt;/td&gt;&lt;td&gt;&lt;code&gt;Hacktool.ConnectWiseControl!8.17790 (CLOUD)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;SentinelOne&lt;/td&gt;&lt;td&gt;&lt;code&gt;Static AI - Suspicious PE&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Tencent&lt;/td&gt;&lt;td&gt;&lt;code&gt;Hacktool.Win32.ScreenConnect.16007504&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;VBA32&lt;/td&gt;&lt;td&gt;&lt;code&gt;BScope.Riskware.ConnectWise&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Varist&lt;/td&gt;&lt;td&gt;&lt;code&gt;W32/ConnectWise.AB.gen!Eldorado&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;VirIT&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Win32.GenusC.IYJ&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Yandex&lt;/td&gt;&lt;td&gt;&lt;code&gt;Riskware.RemoteAdmin!O4vT/8AeK2A&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Zillya&lt;/td&gt;&lt;td&gt;&lt;code&gt;Tool.Convagent.Win32.869&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;huorong&lt;/td&gt;&lt;td&gt;&lt;code&gt;HackTool/ConnectWiseControl.i&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;| 17:39 | [ef758847a68c…](https://bazaar.abuse.ch/sample/ef758847a68cec9f06e1cc353579e716915a413ccec0d4d30a997c597174a680/)&lt;/td&gt;&lt;td&gt;&lt;code&gt;elf&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;| 17:10 | [eaa1b3f0b938…](https://bazaar.abuse.ch/sample/eaa1b3f0b938f4155690e0c68a1221b2554b474ff7618210cf021c24c12a7031/)&lt;/td&gt;&lt;td&gt;&lt;code&gt;exe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;| 16:56 | [657de9dfe850…](https://bazaar.abuse.ch/sample/657de9dfe850d1cbab1d4f7913cec7b253c53260024e75d6d7d7b6d8ad492a46/)&lt;/td&gt;&lt;td&gt;&lt;code&gt;exe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;| 16:50 | [cb0e36788c23…](https://bazaar.abuse.ch/sample/cb0e36788c237fd70520d065490c38a91166e84875fd5153768f3feb881062c3/)&lt;/td&gt;&lt;td&gt;&lt;code&gt;exe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;| 16:48 | [4e82bb677fe3…](https://bazaar.abuse.ch/sample/4e82bb677fe34c499158444b3d3274443877e0c521658f7feef025194ac0a88e/)&lt;/td&gt;&lt;td&gt;&lt;code&gt;exe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;h3&gt;MITRE ATT&amp;amp;CK Taktiken&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Mirai: 47 Samples&lt;/li&gt;
+&lt;li&gt;Prometei: 9 Samples&lt;/li&gt;
+&lt;li&gt;SilentNet: 1 Samples&lt;/li&gt;
+&lt;li&gt;CoinMiner: 1 Samples&lt;/li&gt;
+&lt;li&gt;SnappyClient: 1 Samples&lt;/li&gt;
+&lt;li&gt;ConnectWise: 1 Samples&lt;/li&gt;
+&lt;li&gt;Loader: 15 Samples&lt;/li&gt;
+&lt;li&gt;Infostealer: 4 Samples&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Änderungen gegenüber letztem Run&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;neu: **ti!AB7E15B36FFD** (1)&lt;/li&gt;
+&lt;li&gt;neu: **SilentNet** (1)&lt;/li&gt;
+&lt;li&gt;neu: **SnappyClient** (1)&lt;/li&gt;
+&lt;li&gt;weg: **RemcosRAT** (war 13)&lt;/li&gt;
+&lt;li&gt;weg: **AsyncRAT** (war 2)&lt;/li&gt;
+&lt;li&gt;weg: **Formbook** (war 2)&lt;/li&gt;
+&lt;li&gt;weg: **GuLoader** (war 2)&lt;/li&gt;
+&lt;li&gt;neu: **ti!AB7E15B36FFD** (1)&lt;/li&gt;
+&lt;li&gt;neu: **SilentNet** (1)&lt;/li&gt;
+&lt;li&gt;neu: **SnappyClient** (1)&lt;/li&gt;
+&lt;li&gt;weg: **VShell** (war 5)&lt;/li&gt;
+&lt;li&gt;weg: **Snowlight** (war 3)&lt;/li&gt;
+&lt;li&gt;weg: **VisionBot** (war 5)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sample-Hashes (Auszug)&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/cb0e36788c237f"&gt;cb0e36788c237f…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/5c165f9e39d739"&gt;5c165f9e39d739…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/ef758847a68cec"&gt;ef758847a68cec…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/d017be9a8cabe4"&gt;d017be9a8cabe4…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/46e56e1b47848c"&gt;46e56e1b47848c…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/d32fd18252754f"&gt;d32fd18252754f…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/63604472937a52"&gt;63604472937a52…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/0786895da202ae"&gt;0786895da202ae…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/d3e86ec459fe4a"&gt;d3e86ec459fe4a…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/285abe6af317ef"&gt;285abe6af317ef…&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-12-11_17-48-UTC.md"&gt;→ Vollständiger Report (Markdown)&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p><strong>Stand:</strong> 11.12.2026 17:48 UTC</p>
+<p><strong>Neue Samples dieser Session:</strong> 100</p>
+<h3>Risiko-Verteilung</h3><ul>
+<li>🔴 Kritisch: <strong>55</strong></li>
+<li>🟠 Hoch: <strong>16</strong></li>
+<li>🟡 Mittel: <strong>22</strong></li>
+<li>🟢 Niedrig: <strong>8</strong></li>
+</ul>
+<p><strong>Höchster Score:</strong> 88.9/100 (cb0e36788c237fd7…)</p>
+<p><strong>Häufigste Familie:</strong> Mirai</p>
+<p><strong>Häufigster Typ:</strong> ?</p>
+<h3>VirusTotal-Ergebnisse</h3>
+<h4>ab7e15b36ffdad5e790d…</h4>
+<p>Erkannt: <strong>5/73</strong> (6.9%) – <em>ti!AB7E15B36FFD</em></p>
+<p>Erkennende Engines (5):</p>
+<table><tr><th>Engine</th><th>Name</th></tr>
+<tr><td>| Google</td><td><code>Detected</code></td></tr>
+<tr><td>Ikarus</td><td><code>Backdoor.Linux.Mirai</code></td></tr>
+<tr><td>Jiangmin</td><td><code>TrojanDownloader.Linux.amz</code></td></tr>
+<tr><td>McAfeeD</td><td><code>ti!AB7E15B36FFD</code></td></tr>
+<tr><td>Microsoft 🛡️</td><td><code>Trojan:Script/Wacatac.B!ml</code></td></tr>
+</table>
+<h4>a6678c9b8b0cecd48ff5…</h4>
+<p>Erkannt: <strong>6/73</strong> (8.2%) – <em>Trojan/Linux.CoinMiner.ff</em></p>
+<p>Erkennende Engines (6):</p>
+<table><tr><th>Engine</th><th>Name</th></tr>
+<tr><td>| Antiy-AVL</td><td><code>Trojan[Miner]/JS.CoinMiner.xmr</code></td></tr>
+<tr><td>DrWeb</td><td><code>Linux.BackDoor.Siggen.1146</code></td></tr>
+<tr><td>ESET-NOD32</td><td><code>Linux/Agent.BTK trojan</code></td></tr>
+<tr><td>Tamiza</td><td><code>ML:Linux/Generic.T5</code></td></tr>
+<tr><td>Tencent</td><td><code>Linux.Trojan.Linux.Iflw</code></td></tr>
+<tr><td>huorong</td><td><code>Trojan/Linux.CoinMiner.ff</code></td></tr>
+</table>
+<h4>e06241a16aeac5a21848…</h4>
+<p>Erkannt: <strong>15/73</strong> (20.5%) – <em>ELF:Mirai-DDO [Trj]</em></p>
+<p>Erkennende Engines (15):</p>
+<table><tr><th>Engine</th><th>Name</th></tr>
+<tr><td>| AVG</td><td><code>ELF:Mirai-DDO [Trj]</code></td></tr>
+<tr><td>Antiy-AVL</td><td><code>Trojan/Linux.Mirai</code></td></tr>
+<tr><td>Avast</td><td><code>ELF:Mirai-DDO [Trj]</code></td></tr>
+<tr><td>Avira</td><td><code>TR/LINUX.Mirai.DDO</code></td></tr>
+<tr><td>Cynet</td><td><code>Malicious (score: 99)</code></td></tr>
+<tr><td>ESET-NOD32</td><td><code>Linux/Mirai.FSZ trojan</code></td></tr>
+<tr><td>F-Secure</td><td><code>Trojan.TR/LINUX.Mirai.DDO</code></td></tr>
+<tr><td>Google</td><td><code>Detected</code></td></tr>
+<tr><td>Ikarus</td><td><code>Trojan.Linux.MiraiTR</code></td></tr>
+<tr><td>Kaspersky</td><td><code>HEUR:Backdoor.Linux.Mirai.oc</code></td></tr>
+<tr><td>McAfeeD</td><td><code>Trojan:Linux/Mirai.ERC</code></td></tr>
+<tr><td>Microsoft 🛡️</td><td><code>Trojan:Linux/Mirai.Y!MTB</code></td></tr>
+<tr><td>Sangfor</td><td><code>Suspicious.Linux.Save.a</code></td></tr>
+<tr><td>Tamiza</td><td><code>Backdoor:Linux/Gafgyt.B</code></td></tr>
+<tr><td>huorong</td><td><code>Trojan/Linux.Mirai.oa</code></td></tr>
+</table>
+<h4>1803de04ea901efc40e9…</h4>
+<p>Erkannt: <strong>20/73</strong> (27.4%) – <em>ELF:Mirai-CVH [Trj]</em></p>
+<p>Erkennende Engines (20):</p>
+<table><tr><th>Engine</th><th>Name</th></tr>
+<tr><td>| AVG</td><td><code>ELF:Mirai-CVH [Trj]</code></td></tr>
+<tr><td>Antiy-AVL</td><td><code>Trojan[Backdoor]/Linux.Mirai</code></td></tr>
+<tr><td>Avast</td><td><code>ELF:Mirai-CVH [Trj]</code></td></tr>
+<tr><td>Avast-Mobile</td><td><code>ELF:Mirai-CVH [Trj]</code></td></tr>
+<tr><td>Avira</td><td><code>TR/LINUX.Mirai.CVH</code></td></tr>
+<tr><td>Cynet</td><td><code>Malicious (score: 99)</code></td></tr>
+<tr><td>ESET-NOD32</td><td><code>Linux/Mirai.FSZ trojan</code></td></tr>
+<tr><td>F-Secure</td><td><code>Trojan.TR/LINUX.Mirai.CVH</code></td></tr>
+<tr><td>Google</td><td><code>Detected</code></td></tr>
+<tr><td>Ikarus</td><td><code>Trojan.Linux.Mirai</code></td></tr>
+<tr><td>Kaspersky</td><td><code>HEUR:Backdoor.Linux.Mirai.oc</code></td></tr>
+<tr><td>Lionic</td><td><code>Trojan.ELF.Mirai.4!c</code></td></tr>
+<tr><td>McAfeeD</td><td><code>Trojan:Linux/Mirai.ERC</code></td></tr>
+<tr><td>Microsoft 🛡️</td><td><code>Backdoor:Linux/Mirai.AR!MTB</code></td></tr>
+<tr><td>Sangfor</td><td><code>Suspicious.Linux.Save.a</code></td></tr>
+<tr><td>Sophos</td><td><code>Mal/Generic-S</code></td></tr>
+<tr><td>Tamiza</td><td><code>Backdoor:Linux/Gafgyt.B</code></td></tr>
+<tr><td>Tencent</td><td><code>Backdoor.Linux.Mirai.ck</code></td></tr>
+<tr><td>Varist</td><td><code>E32/Mirai.AT.gen!Eldorado</code></td></tr>
+<tr><td>huorong</td><td><code>Trojan/Linux.Mirai.oa</code></td></tr>
+</table>
+<h4>dca3fbe174b1693ef8f5…</h4>
+<p>Erkannt: <strong>20/73</strong> (27.4%) – <em>Riskware.Win32.ConnectWise.1!c</em></p>
+<p>Erkennende Engines (25):</p>
+<table><tr><th>Engine</th><th>Name</th></tr>
+<tr><td>| Cylance</td><td><code>Unsafe</code></td></tr>
+<tr><td>DeepInstinct</td><td><code>MALICIOUS</code></td></tr>
+<tr><td>DrWeb</td><td><code>Program.RemoteAdmin.975</code></td></tr>
+<tr><td>ESET-NOD32</td><td><code>Win32/RemoteAdmin.ConnectWiseControl.Q potentially unsafe application</code></td></tr>
+<tr><td>Google</td><td><code>Detected</code></td></tr>
+<tr><td>Jiangmin</td><td><code>Trojan.Agent.edgo</code></td></tr>
+<tr><td>Kaspersky</td><td><code>not-a-virus:HEUR:RemoteAdmin.Win32.ConnectWise.gen</code></td></tr>
+<tr><td>Kingsoft</td><td><code>Win32.HACKTOOL.RemoteAdmin.v</code></td></tr>
+<tr><td>Lionic</td><td><code>Riskware.Win32.ConnectWise.1!c</code></td></tr>
+<tr><td>Microsoft 🛡️</td><td><code>Trojan:Win32/Qwexlafiba!rfn</code></td></tr>
+<tr><td>NANO-Antivirus</td><td><code>Riskware.Win32.RemoteAdmin.ljylbz</code></td></tr>
+<tr><td>Rising</td><td><code>Hacktool.ConnectWiseControl!8.17790 (CLOUD)</code></td></tr>
+<tr><td>SentinelOne</td><td><code>Static AI - Suspicious PE</code></td></tr>
+<tr><td>Tencent</td><td><code>Hacktool.Win32.ScreenConnect.16007504</code></td></tr>
+<tr><td>VBA32</td><td><code>BScope.Riskware.ConnectWise</code></td></tr>
+<tr><td>Varist</td><td><code>W32/ConnectWise.AB.gen!Eldorado</code></td></tr>
+<tr><td>VirIT</td><td><code>Trojan.Win32.GenusC.IYJ</code></td></tr>
+<tr><td>Yandex</td><td><code>Riskware.RemoteAdmin!O4vT/8AeK2A</code></td></tr>
+<tr><td>Zillya</td><td><code>Tool.Convagent.Win32.869</code></td></tr>
+<tr><td>huorong</td><td><code>HackTool/ConnectWiseControl.i</code></td></tr>
+<tr><td>| 17:39 | [ef758847a68c…](https://bazaar.abuse.ch/sample/ef758847a68cec9f06e1cc353579e716915a413ccec0d4d30a997c597174a680/)</td><td><code>elf</code></td></tr>
+<tr><td>| 17:10 | [eaa1b3f0b938…](https://bazaar.abuse.ch/sample/eaa1b3f0b938f4155690e0c68a1221b2554b474ff7618210cf021c24c12a7031/)</td><td><code>exe</code></td></tr>
+<tr><td>| 16:56 | [657de9dfe850…](https://bazaar.abuse.ch/sample/657de9dfe850d1cbab1d4f7913cec7b253c53260024e75d6d7d7b6d8ad492a46/)</td><td><code>exe</code></td></tr>
+<tr><td>| 16:50 | [cb0e36788c23…](https://bazaar.abuse.ch/sample/cb0e36788c237fd70520d065490c38a91166e84875fd5153768f3feb881062c3/)</td><td><code>exe</code></td></tr>
+<tr><td>| 16:48 | [4e82bb677fe3…](https://bazaar.abuse.ch/sample/4e82bb677fe34c499158444b3d3274443877e0c521658f7feef025194ac0a88e/)</td><td><code>exe</code></td></tr>
+</table>
+<h3>MITRE ATT&amp;CK Taktiken</h3><ul>
+<li>Mirai: 47 Samples</li>
+<li>Prometei: 9 Samples</li>
+<li>SilentNet: 1 Samples</li>
+<li>CoinMiner: 1 Samples</li>
+<li>SnappyClient: 1 Samples</li>
+<li>ConnectWise: 1 Samples</li>
+<li>Loader: 15 Samples</li>
+<li>Infostealer: 4 Samples</li>
+</ul>
+<h3>Änderungen gegenüber letztem Run</h3><ul>
+<li>neu: **ti!AB7E15B36FFD** (1)</li>
+<li>neu: **SilentNet** (1)</li>
+<li>neu: **SnappyClient** (1)</li>
+<li>weg: **RemcosRAT** (war 13)</li>
+<li>weg: **AsyncRAT** (war 2)</li>
+<li>weg: **Formbook** (war 2)</li>
+<li>weg: **GuLoader** (war 2)</li>
+<li>neu: **ti!AB7E15B36FFD** (1)</li>
+<li>neu: **SilentNet** (1)</li>
+<li>neu: **SnappyClient** (1)</li>
+<li>weg: **VShell** (war 5)</li>
+<li>weg: **Snowlight** (war 3)</li>
+<li>weg: **VisionBot** (war 5)</li>
+</ul>
+<h3>Sample-Hashes (Auszug)</h3><ul>
+<li><a href="https://bazaar.abuse.ch/sample/cb0e36788c237f">cb0e36788c237f…</a></li>
+<li><a href="https://bazaar.abuse.ch/sample/5c165f9e39d739">5c165f9e39d739…</a></li>
+<li><a href="https://bazaar.abuse.ch/sample/ef758847a68cec">ef758847a68cec…</a></li>
+<li><a href="https://bazaar.abuse.ch/sample/d017be9a8cabe4">d017be9a8cabe4…</a></li>
+<li><a href="https://bazaar.abuse.ch/sample/46e56e1b47848c">46e56e1b47848c…</a></li>
+<li><a href="https://bazaar.abuse.ch/sample/d32fd18252754f">d32fd18252754f…</a></li>
+<li><a href="https://bazaar.abuse.ch/sample/63604472937a52">63604472937a52…</a></li>
+<li><a href="https://bazaar.abuse.ch/sample/0786895da202ae">0786895da202ae…</a></li>
+<li><a href="https://bazaar.abuse.ch/sample/d3e86ec459fe4a">d3e86ec459fe4a…</a></li>
+<li><a href="https://bazaar.abuse.ch/sample/285abe6af317ef">285abe6af317ef…</a></li>
+</ul>
+<p><a href="https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-12-11_17-48-UTC.md">→ Vollständiger Report (Markdown)</a></p>]]></content:encoded>
+      <pubDate>Fri, 11 Dec 2026 17:48:00 +0000</pubDate>
+      <guid isPermaLink="false">https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-12-11_17-48-UTC.md</guid>
+      <category>Threat Intelligence</category>
+      <category>Malware</category>
+      <category>IOC</category>
+    </item>
     <item>
       <title>MalwareBazaar – 11.12.2026 01:15 UTC – 100 neue Samples – 71 kritisch – Mirai</title>
       <link>https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-12-11_01-15-UTC.md</link>
@@ -12381,421 +12682,6 @@
 <p><a href="https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-11-27_17-56-UTC.md">→ Vollständiger Report (Markdown)</a></p>]]></content:encoded>
       <pubDate>Fri, 27 Nov 2026 17:56:00 +0000</pubDate>
       <guid isPermaLink="false">https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-11-27_17-56-UTC.md</guid>
-      <category>Threat Intelligence</category>
-      <category>Malware</category>
-      <category>IOC</category>
-    </item>
-    <item>
-      <title>MalwareBazaar – 27.11.2026 07:23 UTC – 100 neue Samples – 41 kritisch – unbekannt</title>
-      <link>https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-11-27_07-23-UTC.md</link>
-      <description>&lt;p&gt;&lt;strong&gt;Stand:&lt;/strong&gt; 27.11.2026 07:23 UTC&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Neue Samples dieser Session:&lt;/strong&gt; 100&lt;/p&gt;
-&lt;h3&gt;Risiko-Verteilung&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;🔴 Kritisch: &lt;strong&gt;41&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;🟠 Hoch: &lt;strong&gt;10&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;🟡 Mittel: &lt;strong&gt;42&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;🟢 Niedrig: &lt;strong&gt;8&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Höchster Score:&lt;/strong&gt; 96.1/100 (4cb6ed1cec23d867…)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Häufigste Familie:&lt;/strong&gt; unbekannt&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Häufigster Typ:&lt;/strong&gt; ?&lt;/p&gt;
-&lt;h3&gt;VirusTotal-Ergebnisse&lt;/h3&gt;
-&lt;h4&gt;8fb6b91efeb4ab7cde2f…&lt;/h4&gt;
-&lt;p&gt;Erkannt: &lt;strong&gt;31/74&lt;/strong&gt; (41.9%) – &lt;em&gt;Trojan.Linux.Mirai.39504221&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Erkennende Engines (31):&lt;/p&gt;
-&lt;table&gt;&lt;tr&gt;&lt;th&gt;Engine&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;| ALYac&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.Mirai.39504221&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;AVG&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Prometei-D [Trj]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Antiy-AVL&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan[Backdoor]/Linux.Prometei&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Arcabit&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.Mirai.D25AC95D&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Avast&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Prometei-D [Trj]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Avast-Mobile&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Prometei-B [Trj]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Avira&lt;/td&gt;&lt;td&gt;&lt;code&gt;TR/LINUX.Prometei.D&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;BitDefender 🛡️&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.Mirai.39504221&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;CTX&lt;/td&gt;&lt;td&gt;&lt;code&gt;elf.trojan.mirai&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;ClamAV&lt;/td&gt;&lt;td&gt;&lt;code&gt;Unix.Trojan.Prometei-10045459-0&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Cynet&lt;/td&gt;&lt;td&gt;&lt;code&gt;Malicious (score: 99)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;DrWeb&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux.BackDoor.Prometei.12&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;ESET-NOD32&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux/Prometei.B trojan&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Elastic&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux.Hacktool.Flooder&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Emsisoft&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.Mirai.39504221 (B)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;F-Secure&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.TR/LINUX.Prometei.D&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Fortinet&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux/Prometei.B!tr&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;GData&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.Mirai.39504221&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Google&lt;/td&gt;&lt;td&gt;&lt;code&gt;Detected&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Ikarus&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.Prometei&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Kaspersky&lt;/td&gt;&lt;td&gt;&lt;code&gt;HEUR:Backdoor.Linux.Prometei.a&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;McAfeeD&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan:Win/Prometei.P&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;MicroWorld-eScan&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.Mirai.39504221&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Microsoft 🛡️&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan:Linux/Coinminer.B&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Rising&lt;/td&gt;&lt;td&gt;&lt;code&gt;Backdoor.Prometei/Linux!1.DBE7 (CLASSIC)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;SentinelOne&lt;/td&gt;&lt;td&gt;&lt;code&gt;Static AI - Malicious ELF&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Skyhigh&lt;/td&gt;&lt;td&gt;&lt;code&gt;Prometei!CB6C04651F16&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Tencent&lt;/td&gt;&lt;td&gt;&lt;code&gt;Backdoor.Linux.Prometei.c&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;VIPRE&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.Mirai.39504221&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Varist&lt;/td&gt;&lt;td&gt;&lt;code&gt;E64/PrometeiS.C&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;huorong&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan/Prometei.c&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h4&gt;1baf3cc8000f03eff249…&lt;/h4&gt;
-&lt;p&gt;Erkannt: &lt;strong&gt;15/74&lt;/strong&gt; (20.3%) – &lt;em&gt;W32.Malware.59521AC8&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Erkennende Engines (15):&lt;/p&gt;
-&lt;table&gt;&lt;tr&gt;&lt;th&gt;Engine&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;| APEX&lt;/td&gt;&lt;td&gt;&lt;code&gt;Malicious&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Bkav&lt;/td&gt;&lt;td&gt;&lt;code&gt;W32.Malware.59521AC8&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;CrowdStrike&lt;/td&gt;&lt;td&gt;&lt;code&gt;win/malicious_confidence_60% (D)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Cylance&lt;/td&gt;&lt;td&gt;&lt;code&gt;Unsafe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Cynet&lt;/td&gt;&lt;td&gt;&lt;code&gt;Malicious (score: 100)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;ESET-NOD32&lt;/td&gt;&lt;td&gt;&lt;code&gt;Win64/Kryptik.HTB trojan&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Elastic&lt;/td&gt;&lt;td&gt;&lt;code&gt;malicious (high confidence)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Fortinet&lt;/td&gt;&lt;td&gt;&lt;code&gt;W64/MALD2.KHQY!tr&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Google&lt;/td&gt;&lt;td&gt;&lt;code&gt;Detected&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Ikarus&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Win64.Wacatac&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;SentinelOne&lt;/td&gt;&lt;td&gt;&lt;code&gt;Static AI - Malicious PE&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Symantec&lt;/td&gt;&lt;td&gt;&lt;code&gt;ML.Attribute.HighConfidence&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Tencent&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Win64.Shellcoderunner.16009525&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Varist&lt;/td&gt;&lt;td&gt;&lt;code&gt;W64/Agent.NJT.gen!Eldorado&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Webroot&lt;/td&gt;&lt;td&gt;&lt;code&gt;Win.Trojan.Gen&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h4&gt;e3e75de320d4d391d0df…&lt;/h4&gt;
-&lt;p&gt;Erkannt: &lt;strong&gt;23/74&lt;/strong&gt; (31.1%) – &lt;em&gt;W32.Malware.93C08E2&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Erkennende Engines (23):&lt;/p&gt;
-&lt;table&gt;&lt;tr&gt;&lt;th&gt;Engine&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;| APEX&lt;/td&gt;&lt;td&gt;&lt;code&gt;Malicious&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;AhnLab-V3&lt;/td&gt;&lt;td&gt;&lt;code&gt;Infostealer/Win.Lzveil.R808447&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Bkav&lt;/td&gt;&lt;td&gt;&lt;code&gt;W32.Malware.93C08E2&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;CrowdStrike&lt;/td&gt;&lt;td&gt;&lt;code&gt;win/malicious_confidence_100% (D)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Cylance&lt;/td&gt;&lt;td&gt;&lt;code&gt;Unsafe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;ESET-NOD32&lt;/td&gt;&lt;td&gt;&lt;code&gt;Win64/Kryptik.HTB trojan&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Elastic&lt;/td&gt;&lt;td&gt;&lt;code&gt;malicious (high confidence)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Fortinet&lt;/td&gt;&lt;td&gt;&lt;code&gt;W64/MALD2.KHQY!tr&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Google&lt;/td&gt;&lt;td&gt;&lt;code&gt;Detected&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Ikarus&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Win64.Wacatac&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Kaspersky&lt;/td&gt;&lt;td&gt;&lt;code&gt;VHO:Trojan.Win32.Agent.gen&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Kingsoft&lt;/td&gt;&lt;td&gt;&lt;code&gt;malware.kb.a.970&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Malwarebytes&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Injector.RND.Generic&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;MaxSecure&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.W32.251126.WardenStealer.a.swat.YR&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;McAfeeD&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan:Win/RavenStealer.NE&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Microsoft 🛡️&lt;/td&gt;&lt;td&gt;&lt;code&gt;Program:Win32/Wacapew.C!ml&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Rising&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Kryptik@AI.93 (RDML:zFLWybku3pvQ6A5pwLjKYA)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;SentinelOne&lt;/td&gt;&lt;td&gt;&lt;code&gt;Static AI - Suspicious PE&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Symantec&lt;/td&gt;&lt;td&gt;&lt;code&gt;ML.Attribute.HighConfidence&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Tencent&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Win64.Shellcoderunner.16009525&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Varist&lt;/td&gt;&lt;td&gt;&lt;code&gt;W64/Agent.NJT.gen!Eldorado&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Webroot&lt;/td&gt;&lt;td&gt;&lt;code&gt;W32.Trojan.Gen&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;huorong&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan/W64.Agent.dl!crit&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h4&gt;fa9e77fab0c6495bdb2b…&lt;/h4&gt;
-&lt;p&gt;Erkannt: &lt;strong&gt;21/74&lt;/strong&gt; (28.4%) – &lt;em&gt;ELF:Downloader-BR [Drp]&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Erkennende Engines (21):&lt;/p&gt;
-&lt;table&gt;&lt;tr&gt;&lt;th&gt;Engine&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;| AVG&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Downloader-BR [Drp]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Antiy-AVL&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan/Linux.Multiverze&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Avast&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Downloader-BR [Drp]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Avast-Mobile&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF:Downloader-BR [Drp]&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Avira&lt;/td&gt;&lt;td&gt;&lt;code&gt;DR/LINUX.Downloade.BR&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Cynet&lt;/td&gt;&lt;td&gt;&lt;code&gt;Malicious (score: 99)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;DrWeb&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux.DownLoader.2312&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;ESET-NOD32&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux/TrojanDownloader.Agent.IT trojan&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Elastic&lt;/td&gt;&lt;td&gt;&lt;code&gt;Linux.Generic.Threat&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;F-Secure&lt;/td&gt;&lt;td&gt;&lt;code&gt;Dropper.DR/LINUX.Downloade.BR&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Fortinet&lt;/td&gt;&lt;td&gt;&lt;code&gt;ELF/Agent.IT!tr&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Google&lt;/td&gt;&lt;td&gt;&lt;code&gt;Detected&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Ikarus&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan-Downloader.Linux.Agent&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Kaspersky&lt;/td&gt;&lt;td&gt;&lt;code&gt;HEUR:Trojan.Linux.Agent.pm&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Microsoft 🛡️&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan:Linux/SAgnt.AI!MTB&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Rising&lt;/td&gt;&lt;td&gt;&lt;code&gt;Downloader.Agent/Linux!8.13C9D (TFE:14:7f7dlmYAy1C)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;SentinelOne&lt;/td&gt;&lt;td&gt;&lt;code&gt;Static AI - Malicious ELF&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Tencent&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Linux.Downloader.cbh&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Varist&lt;/td&gt;&lt;td&gt;&lt;code&gt;E32/Agent.DB.gen!Eldorado&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;alibabacloud&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan[downloader]:Linux/Agent.7a308702&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;huorong&lt;/td&gt;&lt;td&gt;&lt;code&gt;TrojanDownloader/Linux.Agent.bw&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h4&gt;c7937a0589cfc76c51ef…&lt;/h4&gt;
-&lt;p&gt;Erkannt: &lt;strong&gt;29/74&lt;/strong&gt; (39.2%) – &lt;em&gt;Unwanted-Program ( 005c6d501 )&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Erkennende Engines (34):&lt;/p&gt;
-&lt;table&gt;&lt;tr&gt;&lt;th&gt;Engine&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;| Antiy-AVL&lt;/td&gt;&lt;td&gt;&lt;code&gt;RiskWare[RemoteAdmin]/MSIL.ConnectWise&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Bkav&lt;/td&gt;&lt;td&gt;&lt;code&gt;W32.Malware.CE6D6E6&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Cylance&lt;/td&gt;&lt;td&gt;&lt;code&gt;Unsafe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;DeepInstinct&lt;/td&gt;&lt;td&gt;&lt;code&gt;MALICIOUS&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;ESET-NOD32&lt;/td&gt;&lt;td&gt;&lt;code&gt;Win32/RemoteAdmin.ConnectWiseControl.E potentially unsafe application&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Elastic&lt;/td&gt;&lt;td&gt;&lt;code&gt;malicious (high confidence)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Fortinet&lt;/td&gt;&lt;td&gt;&lt;code&gt;W32/PossibleThreat&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;GData&lt;/td&gt;&lt;td&gt;&lt;code&gt;Win32.Trojan.Agent.TQDT4J&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Google&lt;/td&gt;&lt;td&gt;&lt;code&gt;Detected&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Ikarus&lt;/td&gt;&lt;td&gt;&lt;code&gt;PUA.MSIL.ConnectWise&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;K7AntiVirus&lt;/td&gt;&lt;td&gt;&lt;code&gt;Unwanted-Program ( 005c6d501 )&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;K7GW&lt;/td&gt;&lt;td&gt;&lt;code&gt;Unwanted-Program ( 005c6d501 )&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Kingsoft&lt;/td&gt;&lt;td&gt;&lt;code&gt;Win32.HACKTOOL.RemoteAdmin.v&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Lionic&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Win32.ConnectWise.4!c&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Malwarebytes&lt;/td&gt;&lt;td&gt;&lt;code&gt;RiskWare.ConnectWise.Abused&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Microsoft 🛡️&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan:Win32/Suschil!rfn&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;NANO-Antivirus&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Win32.Drop.llafhv&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Paloalto&lt;/td&gt;&lt;td&gt;&lt;code&gt;generic.ml&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Panda&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trj/PhxBzA.A&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Rising&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Generic!8.C3 (CLOUD)&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;SentinelOne&lt;/td&gt;&lt;td&gt;&lt;code&gt;Static AI - Suspicious PE&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Symantec&lt;/td&gt;&lt;td&gt;&lt;code&gt;ML.Attribute.HighConfidence&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Tencent&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Win32.Agent.16004532&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;TrendMicro-HouseCall&lt;/td&gt;&lt;td&gt;&lt;code&gt;TROJ_GEN.R002H06K926&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;VBA32&lt;/td&gt;&lt;td&gt;&lt;code&gt;BScope.Riskware.ConnectWise&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Varist&lt;/td&gt;&lt;td&gt;&lt;code&gt;W32/ConnectWise.B.gen!Eldorado&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;VirIT&lt;/td&gt;&lt;td&gt;&lt;code&gt;Trojan.Win32.GenusC.IHR&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Zillya&lt;/td&gt;&lt;td&gt;&lt;code&gt;Tool.Convagent.Win32.869&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;huorong&lt;/td&gt;&lt;td&gt;&lt;code&gt;HackTool/ConnectWiseControl.i&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;| 07:19 | [3db8beda6ffe…](https://bazaar.abuse.ch/sample/3db8beda6ffed5244ea4c3343c0f7dfbe153421085d20c446c2d8adb4e2f5c30/)&lt;/td&gt;&lt;td&gt;&lt;code&gt;exe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;| 07:18 | [c563c85b9ef3…](https://bazaar.abuse.ch/sample/c563c85b9ef3688a049f29df7424eda621f86e7310159f3065f00d4ca5093759/)&lt;/td&gt;&lt;td&gt;&lt;code&gt;exe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;| 07:12 | [a26c16372d39…](https://bazaar.abuse.ch/sample/a26c16372d3982be4f5280110463196090413023696866211cdb4be259a3cb35/)&lt;/td&gt;&lt;td&gt;&lt;code&gt;elf&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;| 07:12 | [8a0220a06604…](https://bazaar.abuse.ch/sample/8a0220a06604d08a75adb50f2c75bcd5c44457c39effce59e7c07dbd93fc2341/)&lt;/td&gt;&lt;td&gt;&lt;code&gt;elf&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;| 07:09 | [79e7e2035513…](https://bazaar.abuse.ch/sample/79e7e203551314bd53577efa71e6119666e2c6302fb9c9922d7850f7241f5b2b/)&lt;/td&gt;&lt;td&gt;&lt;code&gt;exe&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h3&gt;MITRE ATT&amp;amp;CK Taktiken&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;Snowlight: 16 Samples&lt;/li&gt;
-&lt;li&gt;Prometei: 15 Samples&lt;/li&gt;
-&lt;li&gt;Mirai: 10 Samples&lt;/li&gt;
-&lt;li&gt;WARDENStealer: 9 Samples&lt;/li&gt;
-&lt;li&gt;RemusStealer: 6 Samples&lt;/li&gt;
-&lt;li&gt;GuLoader: 3 Samples&lt;/li&gt;
-&lt;li&gt;FleetDeck: 2 Samples&lt;/li&gt;
-&lt;li&gt;WannaCry: 2 Samples&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Änderungen gegenüber letztem Run&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;neu: **Snowlight** (16)&lt;/li&gt;
-&lt;li&gt;neu: **WARDENStealer** (9)&lt;/li&gt;
-&lt;li&gt;neu: **RemusStealer** (6)&lt;/li&gt;
-&lt;li&gt;neu: **GuLoader** (3)&lt;/li&gt;
-&lt;li&gt;neu: **FleetDeck** (2)&lt;/li&gt;
-&lt;li&gt;neu: **WannaCry** (2)&lt;/li&gt;
-&lt;li&gt;weg: **AgentTesla** (war 2)&lt;/li&gt;
-&lt;li&gt;weg: **ValleyRAT** (war 2)&lt;/li&gt;
-&lt;li&gt;weg: **CatStorm** (war 8)&lt;/li&gt;
-&lt;li&gt;weg: **CoinMiner** (war 2)&lt;/li&gt;
-&lt;li&gt;neu: **RemusStealer** (6)&lt;/li&gt;
-&lt;li&gt;neu: **GuLoader** (3)&lt;/li&gt;
-&lt;li&gt;neu: **FleetDeck** (2)&lt;/li&gt;
-&lt;li&gt;neu: **WannaCry** (2)&lt;/li&gt;
-&lt;li&gt;weg: **CatStorm** (war 2)&lt;/li&gt;
-&lt;li&gt;weg: **EasyShell** (war 5)&lt;/li&gt;
-&lt;li&gt;weg: **FunStealer** (war 3)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Sample-Hashes (Auszug)&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/4cb6ed1cec23d8"&gt;4cb6ed1cec23d8…&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/568457a3f7f574"&gt;568457a3f7f574…&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/47a3deaa3a039f"&gt;47a3deaa3a039f…&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/3ee24d18474191"&gt;3ee24d18474191…&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/4cafe1c3bf6941"&gt;4cafe1c3bf6941…&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/99d5d5cac2d1da"&gt;99d5d5cac2d1da…&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/f38e079d9b9407"&gt;f38e079d9b9407…&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/a3c7ee3195dcd8"&gt;a3c7ee3195dcd8…&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/a26c16372d3982"&gt;a26c16372d3982…&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bazaar.abuse.ch/sample/74e9182a82476c"&gt;74e9182a82476c…&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-11-27_07-23-UTC.md"&gt;→ Vollständiger Report (Markdown)&lt;/a&gt;&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<p><strong>Stand:</strong> 27.11.2026 07:23 UTC</p>
-<p><strong>Neue Samples dieser Session:</strong> 100</p>
-<h3>Risiko-Verteilung</h3><ul>
-<li>🔴 Kritisch: <strong>41</strong></li>
-<li>🟠 Hoch: <strong>10</strong></li>
-<li>🟡 Mittel: <strong>42</strong></li>
-<li>🟢 Niedrig: <strong>8</strong></li>
-</ul>
-<p><strong>Höchster Score:</strong> 96.1/100 (4cb6ed1cec23d867…)</p>
-<p><strong>Häufigste Familie:</strong> unbekannt</p>
-<p><strong>Häufigster Typ:</strong> ?</p>
-<h3>VirusTotal-Ergebnisse</h3>
-<h4>8fb6b91efeb4ab7cde2f…</h4>
-<p>Erkannt: <strong>31/74</strong> (41.9%) – <em>Trojan.Linux.Mirai.39504221</em></p>
-<p>Erkennende Engines (31):</p>
-<table><tr><th>Engine</th><th>Name</th></tr>
-<tr><td>| ALYac</td><td><code>Trojan.Linux.Mirai.39504221</code></td></tr>
-<tr><td>AVG</td><td><code>ELF:Prometei-D [Trj]</code></td></tr>
-<tr><td>Antiy-AVL</td><td><code>Trojan[Backdoor]/Linux.Prometei</code></td></tr>
-<tr><td>Arcabit</td><td><code>Trojan.Linux.Mirai.D25AC95D</code></td></tr>
-<tr><td>Avast</td><td><code>ELF:Prometei-D [Trj]</code></td></tr>
-<tr><td>Avast-Mobile</td><td><code>ELF:Prometei-B [Trj]</code></td></tr>
-<tr><td>Avira</td><td><code>TR/LINUX.Prometei.D</code></td></tr>
-<tr><td>BitDefender 🛡️</td><td><code>Trojan.Linux.Mirai.39504221</code></td></tr>
-<tr><td>CTX</td><td><code>elf.trojan.mirai</code></td></tr>
-<tr><td>ClamAV</td><td><code>Unix.Trojan.Prometei-10045459-0</code></td></tr>
-<tr><td>Cynet</td><td><code>Malicious (score: 99)</code></td></tr>
-<tr><td>DrWeb</td><td><code>Linux.BackDoor.Prometei.12</code></td></tr>
-<tr><td>ESET-NOD32</td><td><code>Linux/Prometei.B trojan</code></td></tr>
-<tr><td>Elastic</td><td><code>Linux.Hacktool.Flooder</code></td></tr>
-<tr><td>Emsisoft</td><td><code>Trojan.Linux.Mirai.39504221 (B)</code></td></tr>
-<tr><td>F-Secure</td><td><code>Trojan.TR/LINUX.Prometei.D</code></td></tr>
-<tr><td>Fortinet</td><td><code>Linux/Prometei.B!tr</code></td></tr>
-<tr><td>GData</td><td><code>Trojan.Linux.Mirai.39504221</code></td></tr>
-<tr><td>Google</td><td><code>Detected</code></td></tr>
-<tr><td>Ikarus</td><td><code>Trojan.Linux.Prometei</code></td></tr>
-<tr><td>Kaspersky</td><td><code>HEUR:Backdoor.Linux.Prometei.a</code></td></tr>
-<tr><td>McAfeeD</td><td><code>Trojan:Win/Prometei.P</code></td></tr>
-<tr><td>MicroWorld-eScan</td><td><code>Trojan.Linux.Mirai.39504221</code></td></tr>
-<tr><td>Microsoft 🛡️</td><td><code>Trojan:Linux/Coinminer.B</code></td></tr>
-<tr><td>Rising</td><td><code>Backdoor.Prometei/Linux!1.DBE7 (CLASSIC)</code></td></tr>
-<tr><td>SentinelOne</td><td><code>Static AI - Malicious ELF</code></td></tr>
-<tr><td>Skyhigh</td><td><code>Prometei!CB6C04651F16</code></td></tr>
-<tr><td>Tencent</td><td><code>Backdoor.Linux.Prometei.c</code></td></tr>
-<tr><td>VIPRE</td><td><code>Trojan.Linux.Mirai.39504221</code></td></tr>
-<tr><td>Varist</td><td><code>E64/PrometeiS.C</code></td></tr>
-<tr><td>huorong</td><td><code>Trojan/Prometei.c</code></td></tr>
-</table>
-<h4>1baf3cc8000f03eff249…</h4>
-<p>Erkannt: <strong>15/74</strong> (20.3%) – <em>W32.Malware.59521AC8</em></p>
-<p>Erkennende Engines (15):</p>
-<table><tr><th>Engine</th><th>Name</th></tr>
-<tr><td>| APEX</td><td><code>Malicious</code></td></tr>
-<tr><td>Bkav</td><td><code>W32.Malware.59521AC8</code></td></tr>
-<tr><td>CrowdStrike</td><td><code>win/malicious_confidence_60% (D)</code></td></tr>
-<tr><td>Cylance</td><td><code>Unsafe</code></td></tr>
-<tr><td>Cynet</td><td><code>Malicious (score: 100)</code></td></tr>
-<tr><td>ESET-NOD32</td><td><code>Win64/Kryptik.HTB trojan</code></td></tr>
-<tr><td>Elastic</td><td><code>malicious (high confidence)</code></td></tr>
-<tr><td>Fortinet</td><td><code>W64/MALD2.KHQY!tr</code></td></tr>
-<tr><td>Google</td><td><code>Detected</code></td></tr>
-<tr><td>Ikarus</td><td><code>Trojan.Win64.Wacatac</code></td></tr>
-<tr><td>SentinelOne</td><td><code>Static AI - Malicious PE</code></td></tr>
-<tr><td>Symantec</td><td><code>ML.Attribute.HighConfidence</code></td></tr>
-<tr><td>Tencent</td><td><code>Trojan.Win64.Shellcoderunner.16009525</code></td></tr>
-<tr><td>Varist</td><td><code>W64/Agent.NJT.gen!Eldorado</code></td></tr>
-<tr><td>Webroot</td><td><code>Win.Trojan.Gen</code></td></tr>
-</table>
-<h4>e3e75de320d4d391d0df…</h4>
-<p>Erkannt: <strong>23/74</strong> (31.1%) – <em>W32.Malware.93C08E2</em></p>
-<p>Erkennende Engines (23):</p>
-<table><tr><th>Engine</th><th>Name</th></tr>
-<tr><td>| APEX</td><td><code>Malicious</code></td></tr>
-<tr><td>AhnLab-V3</td><td><code>Infostealer/Win.Lzveil.R808447</code></td></tr>
-<tr><td>Bkav</td><td><code>W32.Malware.93C08E2</code></td></tr>
-<tr><td>CrowdStrike</td><td><code>win/malicious_confidence_100% (D)</code></td></tr>
-<tr><td>Cylance</td><td><code>Unsafe</code></td></tr>
-<tr><td>ESET-NOD32</td><td><code>Win64/Kryptik.HTB trojan</code></td></tr>
-<tr><td>Elastic</td><td><code>malicious (high confidence)</code></td></tr>
-<tr><td>Fortinet</td><td><code>W64/MALD2.KHQY!tr</code></td></tr>
-<tr><td>Google</td><td><code>Detected</code></td></tr>
-<tr><td>Ikarus</td><td><code>Trojan.Win64.Wacatac</code></td></tr>
-<tr><td>Kaspersky</td><td><code>VHO:Trojan.Win32.Agent.gen</code></td></tr>
-<tr><td>Kingsoft</td><td><code>malware.kb.a.970</code></td></tr>
-<tr><td>Malwarebytes</td><td><code>Trojan.Injector.RND.Generic</code></td></tr>
-<tr><td>MaxSecure</td><td><code>Trojan.W32.251126.WardenStealer.a.swat.YR</code></td></tr>
-<tr><td>McAfeeD</td><td><code>Trojan:Win/RavenStealer.NE</code></td></tr>
-<tr><td>Microsoft 🛡️</td><td><code>Program:Win32/Wacapew.C!ml</code></td></tr>
-<tr><td>Rising</td><td><code>Trojan.Kryptik@AI.93 (RDML:zFLWybku3pvQ6A5pwLjKYA)</code></td></tr>
-<tr><td>SentinelOne</td><td><code>Static AI - Suspicious PE</code></td></tr>
-<tr><td>Symantec</td><td><code>ML.Attribute.HighConfidence</code></td></tr>
-<tr><td>Tencent</td><td><code>Trojan.Win64.Shellcoderunner.16009525</code></td></tr>
-<tr><td>Varist</td><td><code>W64/Agent.NJT.gen!Eldorado</code></td></tr>
-<tr><td>Webroot</td><td><code>W32.Trojan.Gen</code></td></tr>
-<tr><td>huorong</td><td><code>Trojan/W64.Agent.dl!crit</code></td></tr>
-</table>
-<h4>fa9e77fab0c6495bdb2b…</h4>
-<p>Erkannt: <strong>21/74</strong> (28.4%) – <em>ELF:Downloader-BR [Drp]</em></p>
-<p>Erkennende Engines (21):</p>
-<table><tr><th>Engine</th><th>Name</th></tr>
-<tr><td>| AVG</td><td><code>ELF:Downloader-BR [Drp]</code></td></tr>
-<tr><td>Antiy-AVL</td><td><code>Trojan/Linux.Multiverze</code></td></tr>
-<tr><td>Avast</td><td><code>ELF:Downloader-BR [Drp]</code></td></tr>
-<tr><td>Avast-Mobile</td><td><code>ELF:Downloader-BR [Drp]</code></td></tr>
-<tr><td>Avira</td><td><code>DR/LINUX.Downloade.BR</code></td></tr>
-<tr><td>Cynet</td><td><code>Malicious (score: 99)</code></td></tr>
-<tr><td>DrWeb</td><td><code>Linux.DownLoader.2312</code></td></tr>
-<tr><td>ESET-NOD32</td><td><code>Linux/TrojanDownloader.Agent.IT trojan</code></td></tr>
-<tr><td>Elastic</td><td><code>Linux.Generic.Threat</code></td></tr>
-<tr><td>F-Secure</td><td><code>Dropper.DR/LINUX.Downloade.BR</code></td></tr>
-<tr><td>Fortinet</td><td><code>ELF/Agent.IT!tr</code></td></tr>
-<tr><td>Google</td><td><code>Detected</code></td></tr>
-<tr><td>Ikarus</td><td><code>Trojan-Downloader.Linux.Agent</code></td></tr>
-<tr><td>Kaspersky</td><td><code>HEUR:Trojan.Linux.Agent.pm</code></td></tr>
-<tr><td>Microsoft 🛡️</td><td><code>Trojan:Linux/SAgnt.AI!MTB</code></td></tr>
-<tr><td>Rising</td><td><code>Downloader.Agent/Linux!8.13C9D (TFE:14:7f7dlmYAy1C)</code></td></tr>
-<tr><td>SentinelOne</td><td><code>Static AI - Malicious ELF</code></td></tr>
-<tr><td>Tencent</td><td><code>Trojan.Linux.Downloader.cbh</code></td></tr>
-<tr><td>Varist</td><td><code>E32/Agent.DB.gen!Eldorado</code></td></tr>
-<tr><td>alibabacloud</td><td><code>Trojan[downloader]:Linux/Agent.7a308702</code></td></tr>
-<tr><td>huorong</td><td><code>TrojanDownloader/Linux.Agent.bw</code></td></tr>
-</table>
-<h4>c7937a0589cfc76c51ef…</h4>
-<p>Erkannt: <strong>29/74</strong> (39.2%) – <em>Unwanted-Program ( 005c6d501 )</em></p>
-<p>Erkennende Engines (34):</p>
-<table><tr><th>Engine</th><th>Name</th></tr>
-<tr><td>| Antiy-AVL</td><td><code>RiskWare[RemoteAdmin]/MSIL.ConnectWise</code></td></tr>
-<tr><td>Bkav</td><td><code>W32.Malware.CE6D6E6</code></td></tr>
-<tr><td>Cylance</td><td><code>Unsafe</code></td></tr>
-<tr><td>DeepInstinct</td><td><code>MALICIOUS</code></td></tr>
-<tr><td>ESET-NOD32</td><td><code>Win32/RemoteAdmin.ConnectWiseControl.E potentially unsafe application</code></td></tr>
-<tr><td>Elastic</td><td><code>malicious (high confidence)</code></td></tr>
-<tr><td>Fortinet</td><td><code>W32/PossibleThreat</code></td></tr>
-<tr><td>GData</td><td><code>Win32.Trojan.Agent.TQDT4J</code></td></tr>
-<tr><td>Google</td><td><code>Detected</code></td></tr>
-<tr><td>Ikarus</td><td><code>PUA.MSIL.ConnectWise</code></td></tr>
-<tr><td>K7AntiVirus</td><td><code>Unwanted-Program ( 005c6d501 )</code></td></tr>
-<tr><td>K7GW</td><td><code>Unwanted-Program ( 005c6d501 )</code></td></tr>
-<tr><td>Kingsoft</td><td><code>Win32.HACKTOOL.RemoteAdmin.v</code></td></tr>
-<tr><td>Lionic</td><td><code>Trojan.Win32.ConnectWise.4!c</code></td></tr>
-<tr><td>Malwarebytes</td><td><code>RiskWare.ConnectWise.Abused</code></td></tr>
-<tr><td>Microsoft 🛡️</td><td><code>Trojan:Win32/Suschil!rfn</code></td></tr>
-<tr><td>NANO-Antivirus</td><td><code>Trojan.Win32.Drop.llafhv</code></td></tr>
-<tr><td>Paloalto</td><td><code>generic.ml</code></td></tr>
-<tr><td>Panda</td><td><code>Trj/PhxBzA.A</code></td></tr>
-<tr><td>Rising</td><td><code>Trojan.Generic!8.C3 (CLOUD)</code></td></tr>
-<tr><td>SentinelOne</td><td><code>Static AI - Suspicious PE</code></td></tr>
-<tr><td>Symantec</td><td><code>ML.Attribute.HighConfidence</code></td></tr>
-<tr><td>Tencent</td><td><code>Trojan.Win32.Agent.16004532</code></td></tr>
-<tr><td>TrendMicro-HouseCall</td><td><code>TROJ_GEN.R002H06K926</code></td></tr>
-<tr><td>VBA32</td><td><code>BScope.Riskware.ConnectWise</code></td></tr>
-<tr><td>Varist</td><td><code>W32/ConnectWise.B.gen!Eldorado</code></td></tr>
-<tr><td>VirIT</td><td><code>Trojan.Win32.GenusC.IHR</code></td></tr>
-<tr><td>Zillya</td><td><code>Tool.Convagent.Win32.869</code></td></tr>
-<tr><td>huorong</td><td><code>HackTool/ConnectWiseControl.i</code></td></tr>
-<tr><td>| 07:19 | [3db8beda6ffe…](https://bazaar.abuse.ch/sample/3db8beda6ffed5244ea4c3343c0f7dfbe153421085d20c446c2d8adb4e2f5c30/)</td><td><code>exe</code></td></tr>
-<tr><td>| 07:18 | [c563c85b9ef3…](https://bazaar.abuse.ch/sample/c563c85b9ef3688a049f29df7424eda621f86e7310159f3065f00d4ca5093759/)</td><td><code>exe</code></td></tr>
-<tr><td>| 07:12 | [a26c16372d39…](https://bazaar.abuse.ch/sample/a26c16372d3982be4f5280110463196090413023696866211cdb4be259a3cb35/)</td><td><code>elf</code></td></tr>
-<tr><td>| 07:12 | [8a0220a06604…](https://bazaar.abuse.ch/sample/8a0220a06604d08a75adb50f2c75bcd5c44457c39effce59e7c07dbd93fc2341/)</td><td><code>elf</code></td></tr>
-<tr><td>| 07:09 | [79e7e2035513…](https://bazaar.abuse.ch/sample/79e7e203551314bd53577efa71e6119666e2c6302fb9c9922d7850f7241f5b2b/)</td><td><code>exe</code></td></tr>
-</table>
-<h3>MITRE ATT&amp;CK Taktiken</h3><ul>
-<li>Snowlight: 16 Samples</li>
-<li>Prometei: 15 Samples</li>
-<li>Mirai: 10 Samples</li>
-<li>WARDENStealer: 9 Samples</li>
-<li>RemusStealer: 6 Samples</li>
-<li>GuLoader: 3 Samples</li>
-<li>FleetDeck: 2 Samples</li>
-<li>WannaCry: 2 Samples</li>
-</ul>
-<h3>Änderungen gegenüber letztem Run</h3><ul>
-<li>neu: **Snowlight** (16)</li>
-<li>neu: **WARDENStealer** (9)</li>
-<li>neu: **RemusStealer** (6)</li>
-<li>neu: **GuLoader** (3)</li>
-<li>neu: **FleetDeck** (2)</li>
-<li>neu: **WannaCry** (2)</li>
-<li>weg: **AgentTesla** (war 2)</li>
-<li>weg: **ValleyRAT** (war 2)</li>
-<li>weg: **CatStorm** (war 8)</li>
-<li>weg: **CoinMiner** (war 2)</li>
-<li>neu: **RemusStealer** (6)</li>
-<li>neu: **GuLoader** (3)</li>
-<li>neu: **FleetDeck** (2)</li>
-<li>neu: **WannaCry** (2)</li>
-<li>weg: **CatStorm** (war 2)</li>
-<li>weg: **EasyShell** (war 5)</li>
-<li>weg: **FunStealer** (war 3)</li>
-</ul>
-<h3>Sample-Hashes (Auszug)</h3><ul>
-<li><a href="https://bazaar.abuse.ch/sample/4cb6ed1cec23d8">4cb6ed1cec23d8…</a></li>
-<li><a href="https://bazaar.abuse.ch/sample/568457a3f7f574">568457a3f7f574…</a></li>
-<li><a href="https://bazaar.abuse.ch/sample/47a3deaa3a039f">47a3deaa3a039f…</a></li>
-<li><a href="https://bazaar.abuse.ch/sample/3ee24d18474191">3ee24d18474191…</a></li>
-<li><a href="https://bazaar.abuse.ch/sample/4cafe1c3bf6941">4cafe1c3bf6941…</a></li>
-<li><a href="https://bazaar.abuse.ch/sample/99d5d5cac2d1da">99d5d5cac2d1da…</a></li>
-<li><a href="https://bazaar.abuse.ch/sample/f38e079d9b9407">f38e079d9b9407…</a></li>
-<li><a href="https://bazaar.abuse.ch/sample/a3c7ee3195dcd8">a3c7ee3195dcd8…</a></li>
-<li><a href="https://bazaar.abuse.ch/sample/a26c16372d3982">a26c16372d3982…</a></li>
-<li><a href="https://bazaar.abuse.ch/sample/74e9182a82476c">74e9182a82476c…</a></li>
-</ul>
-<p><a href="https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-11-27_07-23-UTC.md">→ Vollständiger Report (Markdown)</a></p>]]></content:encoded>
-      <pubDate>Fri, 27 Nov 2026 07:23:00 +0000</pubDate>
-      <guid isPermaLink="false">https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-11-27_07-23-UTC.md</guid>
       <category>Threat Intelligence</category>
       <category>Malware</category>
       <category>IOC</category>
