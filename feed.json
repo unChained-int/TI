@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-12-16T15:10:42.779982+00:00",
-    "generated_ts": 1797433842,
+    "generated": "2026-12-16T22:57:31.514479+00:00",
+    "generated_ts": 1797461851,
     "source": "MalwareBazaar (abuse.ch) × VirusTotal",
     "feed_url": "https://unchained-int.github.io/TI/feed.json",
     "rss_url": "https://unchained-int.github.io/TI/rss.xml",
@@ -10,73 +10,82 @@
     "note_vt_rate": "NIEDRIGE Rate = evasiv = GEFÄHRLICHER. 1/70 erkannt = rot = schlecht."
   },
   "latest": {
-    "timestamp": "2026-12-16T15:10:00+00:00",
-    "ts_display": "16.12.2026 15:10 UTC",
+    "timestamp": "2026-12-16T22:57:00+00:00",
+    "ts_display": "16.12.2026 22:57 UTC",
     "new_samples": 100,
-    "top_score": 82.2,
+    "top_score": 90.1,
     "top_family": "?",
     "risk": {
-      "kritisch": 76,
-      "hoch": 18,
-      "mittel": 5,
-      "niedrig": 1
+      "kritisch": 39,
+      "hoch": 3,
+      "mittel": 55,
+      "niedrig": 4
     },
     "families": {
-      "unbekannt": 97,
-      "RemusStealer": 2,
+      "unbekannt": 62,
+      "VisionBot": 23,
+      "Mirai": 9,
+      "Prometei": 2,
+      "njrat": 1,
+      "Formbook": 1,
+      "RemusStealer": 1,
+      "Linux": 1,
       "Tofsee": 1
     },
-    "vt_count": 1,
-    "report_url": "https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-12-16_15-10-UTC.md"
+    "vt_count": 4,
+    "report_url": "https://unchained-int.github.io/TI/reports/MalwareBazaar_24h_Report_2026-12-16_22-57-UTC.md"
   },
   "24h": {
     "window": "last_24h",
-    "total_samples": 200,
-    "unique_iocs": 28,
+    "total_samples": 300,
+    "unique_iocs": 43,
     "risk": {
-      "kritisch": 129,
-      "hoch": 19,
-      "mittel": 48,
-      "niedrig": 5
+      "kritisch": 168,
+      "hoch": 22,
+      "mittel": 103,
+      "niedrig": 9
     },
     "top_families": {
-      "unbekannt": 135,
-      "Mirai": 53,
-      "Prometei": 7,
-      "RemusStealer": 2,
-      "VisionBot": 2,
-      "Tofsee": 1,
+      "unbekannt": 197,
+      "Mirai": 62,
+      "VisionBot": 25,
+      "Prometei": 9,
+      "RemusStealer": 3,
+      "Tofsee": 2,
+      "njrat": 1,
+      "Formbook": 1,
+      "Linux": 1,
       "ConnectWise": 1
     },
-    "critical_rate_pct": 64.5
+    "critical_rate_pct": 56.0
   },
   "7d": {
     "window": "last_7d",
     "total_samples": 1100,
     "risk": {
-      "kritisch": 519,
-      "hoch": 84,
-      "mittel": 447,
-      "niedrig": 60
+      "kritisch": 510,
+      "hoch": 86,
+      "mittel": 462,
+      "niedrig": 52
     },
     "top_families": {
-      "unbekannt": 478,
-      "Mirai": 368,
-      "VisionBot": 85,
-      "Prometei": 57,
-      "ConnectWise": 18,
+      "unbekannt": 513,
+      "Mirai": 343,
+      "VisionBot": 96,
+      "Prometei": 58,
       "RemcosRAT": 14,
+      "ConnectWise": 12,
       "Snowlight": 12,
       "CoinMiner": 9,
       "AsyncRAT": 8,
-      "SilentNet": 8,
-      "njrat": 6,
-      "ValleyRAT": 5,
-      "Formbook": 4,
-      "RemusStealer": 3,
-      "Hajime": 3
+      "Formbook": 5,
+      "njrat": 4,
+      "RemusStealer": 4,
+      "Hajime": 3,
+      "AgentTesla": 3,
+      "Tofsee": 2
     },
-    "critical_rate_pct": 47.2
+    "critical_rate_pct": 46.4
   },
   "history": [
     {
@@ -96,18 +105,18 @@
       "hoch": 18,
       "mittel": 5,
       "niedrig": 1
+    },
+    {
+      "timestamp": "2026-12-16T22:57:00+00:00",
+      "ts_display": "16.12. 22:57",
+      "samples": 100,
+      "kritisch": 39,
+      "hoch": 3,
+      "mittel": 55,
+      "niedrig": 4
     }
   ],
   "history_7d": [
-    {
-      "timestamp": "2026-12-09T17:43:00+00:00",
-      "ts_display": "09.12. 17:43",
-      "samples": 100,
-      "kritisch": 48,
-      "hoch": 1,
-      "mittel": 40,
-      "niedrig": 12
-    },
     {
       "timestamp": "2026-12-10T07:26:00+00:00",
       "ts_display": "10.12. 07:26",
@@ -197,12 +206,121 @@
       "hoch": 18,
       "mittel": 5,
       "niedrig": 1
+    },
+    {
+      "timestamp": "2026-12-16T22:57:00+00:00",
+      "ts_display": "16.12. 22:57",
+      "samples": 100,
+      "kritisch": 39,
+      "hoch": 3,
+      "mittel": 55,
+      "niedrig": 4
     }
   ],
   "ioc_hashes": [
+    "d8cb8f0af49ec581f723dc93508c76a00f5c711f6f14533bcc52f5257d76c504",
+    "a16047aaeba4cb76129bf8d3378115c471f1e9e550ce3b61205787a46e68d2c1",
+    "3d0cc7d661c47e43b87853ba45d5c64fbe9ec669a0068bc37bb39c4579951fbc",
+    "c76e7a17ac450f2dc0d763763c8ff9a0f571fd3276cd4f0497e4715c34ee5238",
+    "1a273823f34cec71993b6ab078c2e794a03c222b5466e10faa50900bf841d596",
+    "2a2634d16bae3d96c82553b1fb7359323ba36facae30bc053da1a10e18a905c1",
+    "bffef9b934dc1fe5e887b6cf96c56d0a39b49b05bb20718896a29b4fbd9184e6",
+    "bca6c26e406f27d14ac1bf97257b405f63f7b9b2a51e0eb5000835c2ea56d68e",
+    "e7b99566b9bf32895ed581c016f67b69553010471d994f55763a558443dee070",
+    "94088e3a42ca303f09e8b1f10a89f46600b2178d7883cfa0f3c9a93319e86d48",
+    "f0a85cb6506875c3c0e01342008c9a2bd35a5c39455bcf45a5957d92c4129a8a",
+    "b0fbb1f9ca02e68ca338ee414c16a7de10f402d418e562cc06e9a4830e4b55bd",
+    "43b7f55735a7d597cc3eb3c93c2d79dcc9b689e4e8669531232c05f8847b4d66",
+    "f7928abd49146c291736990a2ca3849c352b2ecfc3c61f4bc3f0e061eb94de39",
+    "3475b19906df6169769afd2c012e897b72ad8f52c712db90ea01293f583a173e",
+    "8a6383962ff059c8ca23c85f4cc6e449bab71ea70b491148c4f4561dd0a4f259",
+    "57cdaefee8b913e5887c2ebc437b2bf406e59210e836c38dfc12f0c29875a678",
+    "732d141b30834f26396b5e4aad670e9ffc18df59f6a3add31acee05d6e3b127b",
+    "3f01e91ff246f8cc846d78923002bd50fe872dd13bad7fa990f0c587e8fe5c9d",
+    "8ae8fc984f62c239508d5ef2bbf68d54a4bd52de4e669b010ee8003ba78b284a",
+    "721c3164e1f8e8e4f66cd16fddeb02a12930165bdf81bcc14c56583a903dbea2",
+    "333ff303c73e1aa3cb9676802df8990fb4a1726ca8f1ad2ace639748d4b741eb",
+    "f9bfc8641ae291add1b83fa1b146bf00f6260fec9a8f128554578c3c5aaccaec",
+    "d19474180562217ece2fe96484f70c08be6217b8da6515ada758eeb78b24ae23",
+    "9490f98004afd3e834b34dc3d37e5a4441240b740c7e68a47febe635712a9ee8",
+    "9e0206d270b7b6b069ed888785410ffe482dba62c3e266b937e29207db2ee175",
+    "0353c7d3ac430a95c8c981c3a4ac2289cf759bd0c2d435e5bdd91699bdc730cc",
+    "e15df2d7025678d126bb7fc30d2a7fa9f8938ee7325447039b935e26636a3163",
+    "8556476ac84d459f2db9690ac0f3d9572f6b19e5beaa55bf479c7235923e30dc",
+    "9ebf726755042575a86d10111ce4e1f818847f57ed23ac3446b812cb3744dc08",
+    "96dfae98b386f4e6bdca78c037989de2e32bf085bf6ece1fd7891df3368dbd5a",
+    "1c6bb130dae2cb2df9d5ac42c8b5dc6e6768f2b1b33f872434bc49b9bbef6ef4",
+    "b285debcbf2be4e5a32c68d3e361d31a14f37233c87d9e4fc2c3bdc539c790e8",
+    "da0d0588fc4cf1b8449c32cce14f3e2e3f5fe1a2b7eb4032c1d22936dcce8a7a",
+    "6bb177af44e1dfc198c6e8b0206cdbe3131532928cadef5a2b9a4f97610e53d8",
+    "532ac279adf39370c9babbd257109f087d337cbbe3eb28ed774e30bdce959f2b",
+    "a59ee271853e7d61388549b1b10fe38eaedc3e5567ffa8ab0251049dd87b80ae",
+    "0c5944295b1ad6ec438570ab20f39f344856f49ee8927389d9172839021bd876",
+    "9052573ef6bc5a1d9b490ba350e6cc778e4b8e82507745437d68ce11fa237fba",
+    "dd04cc9c257fdd1b1a6a6960159f084a7fd7d220cd22fec4196d34abe33b239e",
+    "5b19b7d4de14deb86f8dd24f492c72948b3021916f1b1e76fa98f9ebe6c0a168",
+    "b557cabd8bbe3b1ec801614801c010c239735f94b7b37d740fe48b1a978ba6ec",
+    "3d365dc45fadd387fb8673c5471c54b150f2fdcc95b1acd706e61b9dacd59da4",
+    "ea9fa05ec828e4914df5a54a8167e04b21d063f80779ca5483b457ca8d4080b0",
+    "0f856e75fa49099c9740486d236e50c35ab53f5ca4fc5310e125c236c776830c",
+    "00ee0895cf7255deb1bb3d95ed3213177bc0001c3697a0fcd5a248f46792148b",
+    "9ed2486e3067667023934ea0838610e70a4e19bad37098e428eb094e6f59afd2",
+    "ca49a7e0bd7d5b3e19a3d53d09b29234ae39d208a4d6f2a17b5e9207d596d09e",
+    "927c9b21949ea4a2f488e37ec6a4674382a7faafa0f4ae9c2aeec5908354351a",
+    "a8bb210af80a6db31eb5f261308531c165565e99300c831a4eba64db07d73d57",
+    "baccf9bd908e80d1cec679ffab41d85b4162b62bfb0e2decaba6324d8548a669",
+    "7756a9914a9ed91ad28b687cb7b35341f08393fc514d5e6804b3b42db29eddb6",
+    "ab9059d39a498f9d21ef311b7a0a1098456c9e719596df312c43e01da1c0e795",
+    "31722e533401a299426637c33c833dc341ae9fc65591321d74861d32a7911dbd",
+    "ded489ee678148b1895d6fa7e863a31ae9d9ba5692ff62401033dd0c50f251d0",
+    "1472e1fa4cf7bab0a688556b966a3165eaed2448b965f8a6cb2ee469e2a56a34",
+    "5b3095a480d643f8494b68d8135dbe822dc283116c70d5ee106e3538a0ac4fab",
+    "90a63d40d384f26021cdc85fb27ae9e6d0a41020d48c9d10f51cc6c541bd0fb8",
+    "7db49de04a423bea93b2cbcfe11b8fb6f6d8f4e56337554f78c935275f6c8cee",
+    "80832e0b9342923689948e11511df23b4a64acb4912516272616fd4f5c568ce2",
+    "5ed9b2eee1011f637dbbe380ce57bd73ebd519152cd02257237491984b8ee172",
+    "1ffea09e36b11b7caeebcf15350b6e6a064cff942e8e4092ddd1e1f5f8accfe8",
+    "be14ffe28262dd63b722a0058fd1e576a1471d21aefbe52616634f1ab893a20e",
+    "02ffad5e7f51c25604bd72ba952f6cb6205f6ef45193e39ae0cc2a71a161708e",
+    "e91bdd71d415dad5262ae4a4d0c84612bc57f190e6f46edf82efff0d7999bba7",
+    "829d6751132bb00435c3ecf4011b9ca18c99030ef02d9fb328c2640de3aa9458",
+    "fc62b9fbca0d6d580b7507f419723e3a8982e8f03cf557f491bbdbab9001d125",
+    "33224402ce507191f206d5d778953fc127d8254aef33e39fbd595622045ea355",
+    "088d3dc9f0c78d5c06310cf7ad5cc5c6721785beeb8bdea2525ed93445fb7d91",
+    "81c51762b2a0ac401a15d11910013f126c9abf4b2ef81ebbd176ff886764cfdc",
+    "59ca7621eb20db4475c2bcb111c968187dcba2b2b46e028bacc3b668a9976566",
+    "dffc588408e102b2724b44dcc9f2853413d2b0ea939ae7870b7c82fba1a47ffc",
+    "ac6c9762c37cf07a31daf9cd795756e6d6add4adef9088421a6948ae9e17bc48",
+    "00b6aae3fbe13a1cdb6c7db79ace9ff3c5fa049c8a6639802488437e1cbfd5ac",
+    "6909ce273cf75a3766f10744a9f2a9cfb1813f88f72a115524c3fe068ca0940e",
+    "53125501a1ca15ec6313968df0fb50a67734f9590378219c258f62eca9974a65",
+    "0a502d690c68c00152b67f258475efcba0cbc5d8f38cd38730f4c5f02e9e4bf5",
+    "84ba02855106a377e8c0de4e029d400f4693bdac3046c925963955480fa50a60",
+    "bc79f6cd7c25e0bfd3a9b0a38c90646d373e6b9fde7ec8a17ff13cc1ebb28e91",
+    "7801de5691cd71cce58769c6a72431c9f7fe5267f792682e4b343a83bb3ee322",
+    "94b34d8c3fd49fc6669cc89aae79e8f3974a438948d73a3c02a217f83c9cd985",
+    "27b0177a48cbb796c805b7b588ef7a026cefd2d6f4be7eaaa2c40f9c66e65c68",
+    "92f96818878a15f54ee2b90a489c0d2458e4a479146bccea51c34cfe352adca1",
+    "d5b9331e6c35b3c92b1d7c244790e4f77f517002183eb03f477ddd6f81054a40",
+    "4a0e9af7a00858bfec5b0cd3f6c3c74e85cdc39ec61f6ff8e6ed0dba2e590c89",
+    "93bce5f386543a996b563b05b11983410c5608dccccc06541d1d59b8be403852",
+    "fd212f928cdaf57fec22a5a8c99ac784e95119f772026f5562b3c469a0870990",
+    "dab5813a0c8e8b6c1d0955ef2e82fcd83f0a05f502a9b7d2c485276cc026d26f",
+    "e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722",
+    "731120e1e9af5da482389c32249f846529ad0936fc710d82c380c8972a5ae2cc",
+    "dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc406f43dd169003c22",
+    "2af7b513c05e76d7da5f75bb0a223c894a706c99ef2c2ddfe4eae542f95a08e0",
+    "5e83b384a2f3d824611152e9dc7e7537b8f97908a9e86920ad83ecffa8687b71",
+    "c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16",
+    "23f5878382b6e26db55ea877de80b631e5123622d0a64394c1f7466554a1aca2",
+    "15b4055fcec136106d6ed5bafcae8c53e22f032989d39032048d9694d9a47032",
+    "a94c4034de541ca3aedd870fcf8561e0b49641f3658db23f58cf3d4e734859f1",
+    "2fe46ea7ef86058f2362670b240fd78c3a66f23a9210c1d53097cc6bd018ca43",
+    "7ae4c66544025fb0a67ed75dc1ae10fb8a4999116c9f23dff46c577eaafae53e",
+    "593c379147a8e9eebb1f681f124a44370c9dc26d60bb44c7754fa2f1f901b8cb",
+    "4ff61216b1b59efedfa42ee2487a87fce72168c31a7474c6d6cb1b3191bd26de",
     "dee3f579f77dd31d40fd9676062d68183f37d849dd1b4e9bc71aeb21f3294a6f",
     "2540711d117c06e8b6e769fb49082b5d3dba64b6ca08e4dc848edd077c62a4d0",
-    "9052573ef6bc5a1d9b490ba350e6cc778e4b8e82507745437d68ce11fa237fba",
     "36c7dca83cd1f1b63a4a2936500b4727bdb30ea9d05a7d62ab75d7068d69ac95",
     "511e5843c553dde5bce13eb5adfc028cf91885d8dc99f81e703acff9923f557f",
     "6a1c6e852023c052fbe91d99f7f80c74c3a817769b23c7c3e819db9f0265e165",
@@ -299,139 +417,315 @@
     "99841c1aa7d8644ed2e05a129bf36b9393e0ea62293d9d044ae5d63acb7cffc2",
     "744a82e53009adbda518118a5df5bb8fc49b67dd813a82495a8bcda5f5c8a749",
     "473c65773c1b74417aa7f8ce8ef97bba5757796b9bfccc15bedf57a3f74e3408",
-    "f66724c9c1168c3a9dae5332bf03ed8ad91010bf5860176c23d501e2761d4806",
-    "bd5c5617f9fba4d3df889dfd8c63ac792c08b1f27fe32e88293ea55225861812",
-    "98f929d594bb7d862dc25f5d1df4075937f7c6b67ee620433aca94f925ce9280",
-    "b6317b6be677c68eaeb7b8811fd92289de2750b0c4ecc8c5bf4121942789382d",
-    "f5c1ccae6e86169c5d8aafb253113f41477978d3dcd6272883fc18846c8ad064",
-    "aff363bdc2d2604173d5e52f8e9e0a845dece1cf97b9d8f9f4fae0a64849a589",
-    "57c3ccfd0fc08ef437fc197f1ddb946e958b6970827a5294696f0098948e9401",
-    "494782ca39f98c155e4ee49e41b839b35541f52b76bc231dcaf287352ed863bf",
-    "17505959314ca4c17e678bd9aaac8887eb2f399670f266e38d9df91395b9a19b",
-    "20e9733740a9a653ce6da39f736e43b2e779ab6733a87b29deba1b3efad27253",
-    "5ed8a6730339e99e3ba7862ca1baee34027b69c7566e4e37d44f57dc0a8b3ffa",
-    "4de752b00a588d9e7a4036c1e2d3ded285141571ca9edf24472eab84e1f9ff70",
-    "ee9360819a24a98acfe5cf0573fe95129da6baf5e0fa8712f500aaf16a45d35e",
-    "64193ca9b2bca8611bb2976f2432eae13dd3c855088bae11912b5b7ae1f6c98c",
-    "47d73f8696cac8c22320620f07981edbbe998c75b1851760be3ab41916d651d2",
-    "7fd9c3fb6e085826ebdf2e4b90627060d063db49962f50e7663131dced99c262",
-    "80f861df39a727e20331b092224d6adf8cd9079e72c96cf6c0373fa3309595c1",
-    "4d250afbad2ed7ac98591c447495408c1b1926fed8961c2c30cb68976a93970a",
-    "e3ab5d47cd75e9959667395010184c3c212cb5e9fe54aec802aa55a32eefc733",
-    "87d4779d9267f0d1b2401d27f6136370cf5f9a561cd6574d81f6c913cf61a3e2",
-    "78fa42ab04bdf5960343dda35f44ea7283fe7264a7fd1b181c8a765f97b03e2e",
-    "117e75daf8d1fbe1e0ebaeb7cf58b6c0b4559e3593cb5cc9670c732924412664",
-    "b0e75794acba13d891b2c833bbc287d3c6feba2527586fb54f06c74cff7ed352",
-    "9b9ad4f4b7b02f53877e295a5e0a861869c316f3fae9f54954cf8c0eab68df56",
-    "a42ee02d0455d51a033702bd45965ba2c2e0975fa6aefd47817f552b12ad2d25",
-    "75ce23d5c1d17960db397cf26081bb06ad9712bba9fb26a54f031a2d61d42e1d",
-    "ad4249483ef83d22e5e982bdc2444238a27471cff46471fdd546287ee94a9b95",
-    "99bfe4600b1b0b90804979e30ab0d1af2a73de2be8b98d35047e3004ab8aea76",
-    "fe48bee70ab474d346288b6692a6bf538778bfd8833c553a61b7a0543c241069",
-    "af04a2fc7940a1a961bdb24f55f582043c0e29f1216c4ebea4bd580c7892ff81",
-    "8ad8f52698e86d411f7846b9ed85c0389f995c530b84fd1733722ab663d3099c",
-    "1663627fb6945a98e817caf1580b7eefa50e7bfa0e65b2810361035e62273daf",
-    "dbf82988aadfc0916de54d72eb69d9dc0dbb04f049ea3cdf1dbbfad4d2e4a5c6",
-    "d7b09274aec93ab426417642fd41120bcc503de99a2f7ee668f96c0ff61e3729",
-    "17947139a83bab6a61907358668fea8b065dade49597e74f839c76ed9d22899c",
-    "b20f925d0f12bb104c046b11f37e8b4bd0d0a31132f8b2856ed3e8e02a1a0e9e",
-    "c7813a7dddd65a2d22c4945ca9be35c4bfb73821fe5b16a11c6c5f1883e86a17",
-    "63259649c37e0b2427d54f07c530011d821acaba9b1c04e35c6208eb98171248",
-    "8e6374ae9ceccd41e900d9fdbfd0a7ce885a34ff081c5eac4f2d96a5c0b3f338",
-    "2af7a15acb02bd4a768fa78f4eac819cfc8c237d131fa7adc62fc8d220cec660",
-    "74a97bc954f0e61d7f57719e1e2f346d889c8447e12e63bcd51c4d33548f65b9",
-    "f0442f8b4d898489bec40d87e3dad889ae9adf5ee9ea2a584e26dfd0e79d47ef",
-    "4683175e77ad2bcc8c92bd69ec0a31a1290293627774c27c3fad5da757557525",
-    "94029dd34c84d7677a75827d090db97c871c5c3a83f30445b03ca0fcf9c66990",
-    "b9390a0e256f6415f88046495ed92710d58c4b0be1ad589c2da70632847bfd3b",
-    "f877dedbc5804b0ba47f467b6ac5b4541e3cde98fedc6f39529b95a92d40d0d6",
-    "b2e52b090514db4d445582df828f7cb3a9893e45c3807b05a67a0148785f36ac",
-    "295ba23e8fbb80089e0af7547a62e9645cba3c2e85cc5445633088daf59bc7dc",
-    "a90f6d10da5412e712ff8e0df7068cef2428c8a2b8863ac08fc25c7d6057ae3b",
-    "455fd67ebfca01c12a981870987b19b4ec069a939211bd9a6cdd03255d915073",
-    "8c9de49c0167c9a654c467e5187f9ba37cc1708c2bfd15d3586fd392e70d5606",
-    "a9efe1d9344f6647d7d7e4a7d8bf59dd5bd72073d7b2c6f0815f745beef749d1",
-    "57d39e0c3870a5201ea3c0a8b08d06ce60d6e844204136feef517822aa402d0b",
-    "abd2fe1ca9477d23dc2bb69fe9d6712ab769759ed62c23f26fd9892fcaa60e5d",
-    "dca3fbe174b1693ef8f56558e13ae06ad583fe48711a977e4c44af00fe532000",
-    "128c2ebda7c581b53b01d12948af5621871eacd22d74848fcdd1f5a97e3cadee",
-    "1f0c993af9b25850537405681c4a9f08cdc6513acf3c09a3199a645884f3da4d",
-    "607e658b717417168c0e8787255f2b20659635703b70a50a52f3cfb8315c05ce",
-    "f57a7c58d94e3a255f6a9c471b5f314ef024e4fa7a300bebce81bbe9178493a3",
-    "582c673f1cfa675155e9d9a0bb3de429dcf2123b041bc09045037b7cfbca6617",
-    "9569970bc2c394e9086fca96d0301e36f16415a8735ef579701d0393586156f9",
-    "e76af59136324b15bcf0f3d5ec319159b95c386162fb35de74d71da739f39dcd",
-    "ab63d962a7fd98add1a7d0eb0e9e42e6d61245171ce503da9b002231277eee7b",
-    "7c1b719ee2770be62fb91e05ca8e65eabd3f8775d422bf253e34b4b0e67f9821",
-    "f14764db355cb35ca2a77876fdc3325c2d30155fd40e780c8047811c15167de9",
-    "04e30162f94e2c77ecb3ed4428499322d4dcab9a6bfb61cd900051752ce7ab07",
-    "c072d195835cff34a6a38938b3a0a7fe55ca946f95e53bc4e8e1935e015e6c4f",
-    "ef11c27121a77dcb328e5824a1620bfb28895e10520607d4fbe0a72221bbb89d",
-    "585935a251938045965010b3e59ebf60af778841df068782f10cacf2d1540457",
-    "03c4b7dab347bc6ef3d637d6b905becdc96f5f12fbcea3cfd999d07a402ce4b6",
-    "6047ac8f781f7d78fbe17fe1be48cf98043c99facd9d4217ada805ff641302bc",
-    "3fd6a113ba0f844178b6f838a7957da77f6916f2149cc221ed661548ee6e8a2e",
-    "575a34f1fd01343c81013ef376daeff32976721a46da6b2f9dad5469a99f5b05",
-    "2070b2634bc9fde47ddc68690e38f0eeb100e89ff1b224c281a1962ca232db3b",
-    "f3b6956bf6d03550fa295813657797a3c9bdb1a3ca36c29e840b9e3f7c5858bb",
-    "db61e201ec9fed56eea93ded0c5815894840c142b5ae33b9628147323bdab3fe",
-    "2011b9575fc70795c278590d0e63fab161beffff93ec5334c3ed3c9069903955",
-    "566b4d830b72dbea8b160c4da6dca15f023e2d8055846b31a0402b4510ca63ae",
-    "7d46e3c3622950191446822580a6c62242a126041ee4544e25657532eaa9d5bc",
-    "e935547571e86fcc394a76e3670162521cf6208ed6027a2a6249161f9f4c753c",
-    "a625dc2045e633ca60f000d40ee5e6b99ac22cd26dd4ceb8302aef8aaec8939f",
-    "e0aae7f28ecce6aed50eee62144925728af58caf96bc17a9a2187b44b71e8d71",
-    "95451cab105ea4418aaea39d52c228e7f509a0da38bd679dddbca1de7f058793",
-    "6fa45d0bba5fcd2b7e97b3d55a0aed64d73fa7b7fb10902fc87f81510925b02f",
-    "f2a2fdb489924f31e0bdf383e49c2dd614369a687b3a99abd3cc7d9888e9a0e7",
-    "083d73c359215f40afb937d46cfee5d24ef7fe568b2715c2a95f5d5cb804a39a",
-    "9df9c0f81cf50b07d22af8334ca0882174427b2a4e25cb0ae85cd554ea1e2ef5",
-    "64517d8f749e63b554e7fd5a8cca7853898f88ee1659aa1650f5e306c1968c67",
-    "e560de219a093f70036ac40bd5a322ac7dadc70c81c18be5d2f0a0ad7f70ee27",
-    "25ec22dcc8a34bd524f6c79db462ceaf527606e7128ff6ae07012963750f7123",
-    "8000fb0893c57d9e1759d8c8cb8981d1d00d3a4ecffff01ac4709415b1601275",
-    "d2bbed245fb6e5765d1b990ee48291320c89e9aec929d41ff6d23ea02624c190",
-    "42077260b80f45d3d0e9113130695a4f7c619ec2b4469fc2a4496d2e90cc7764",
-    "8ac28c6e8dbb2327a230552cc714faf0865d13bb3e5d03f056d89d62e1690af9",
-    "93a90d51817d649bdbd4ed4c2641741923c4ce0c77dfa61889644167976f2f5e",
-    "7a48fad984541214029fada9088b39257f6d544de26f7e7428c9c7a874639bf9",
-    "0c93e95b89a31a68d95fc01a5713018819f0411c6579128dbe5a3a984912f0e5",
-    "9bc763619d6d592c02370cc424246d082bd4555777318a662aebb7978ba0625c",
-    "bcc49c6b5792f2183fdcf1527693fcb5c4f65ad4378ed52e80ee98218dca8dd7",
-    "42e217ecd8cd47ccce4369023a65bb9028023c637c229a846b47d8a420cebf78",
-    "2ba7a260dd9eaeddca3420ae1a2985d3a4a09455bab7e1e8e51b9eb7fad42335"
+    "f66724c9c1168c3a9dae5332bf03ed8ad91010bf5860176c23d501e2761d4806"
   ],
   "ioc_hashes_24h": [
-    "36c7dca83cd1f1b63a4a2936500b4727bdb30ea9d05a7d62ab75d7068d69ac95",
+    "94b34d8c3fd49fc6669cc89aae79e8f3974a438948d73a3c02a217f83c9cd985",
     "5ed8a6730339e99e3ba7862ca1baee34027b69c7566e4e37d44f57dc0a8b3ffa",
-    "9052573ef6bc5a1d9b490ba350e6cc778e4b8e82507745437d68ce11fa237fba",
+    "e7b99566b9bf32895ed581c016f67b69553010471d994f55763a558443dee070",
+    "93a90d51817d649bdbd4ed4c2641741923c4ce0c77dfa61889644167976f2f5e",
+    "2a2634d16bae3d96c82553b1fb7359323ba36facae30bc053da1a10e18a905c1",
+    "494782ca39f98c155e4ee49e41b839b35541f52b76bc231dcaf287352ed863bf",
+    "3fc784c2274a2a510d17035f544b4174abc71beb1a19198bc24fffb001a966d1",
+    "2540711d117c06e8b6e769fb49082b5d3dba64b6ca08e4dc848edd077c62a4d0",
+    "98f929d594bb7d862dc25f5d1df4075937f7c6b67ee620433aca94f925ce9280",
+    "dee3f579f77dd31d40fd9676062d68183f37d849dd1b4e9bc71aeb21f3294a6f",
+    "bd5c5617f9fba4d3df889dfd8c63ac792c08b1f27fe32e88293ea55225861812",
+    "3d0cc7d661c47e43b87853ba45d5c64fbe9ec669a0068bc37bb39c4579951fbc",
+    "bb75e8b56b91791ffa57285895c76bbd384cd521fe56fae86d33a6c1bdd46079",
+    "6a1c6e852023c052fbe91d99f7f80c74c3a817769b23c7c3e819db9f0265e165",
+    "36c7dca83cd1f1b63a4a2936500b4727bdb30ea9d05a7d62ab75d7068d69ac95",
+    "73d95534ae0061a1dae471bdb2bed29e4b958af8d9b4ad148439edbccd56e463",
+    "20e9733740a9a653ce6da39f736e43b2e779ab6733a87b29deba1b3efad27253",
+    "ef14dcd0e7057f0042daae5646417ac7823bfb9588f5e4b1f350fd797bfba97b",
+    "abd2fe1ca9477d23dc2bb69fe9d6712ab769759ed62c23f26fd9892fcaa60e5d",
+    "b557cabd8bbe3b1ec801614801c010c239735f94b7b37d740fe48b1a978ba6ec",
+    "511e5843c553dde5bce13eb5adfc028cf91885d8dc99f81e703acff9923f557f",
+    "b6317b6be677c68eaeb7b8811fd92289de2750b0c4ecc8c5bf4121942789382d",
+    "94088e3a42ca303f09e8b1f10a89f46600b2178d7883cfa0f3c9a93319e86d48",
+    "bffef9b934dc1fe5e887b6cf96c56d0a39b49b05bb20718896a29b4fbd9184e6",
+    "d8cb8f0af49ec581f723dc93508c76a00f5c711f6f14533bcc52f5257d76c504",
+    "dca3fbe174b1693ef8f56558e13ae06ad583fe48711a977e4c44af00fe532000",
+    "607e658b717417168c0e8787255f2b20659635703b70a50a52f3cfb8315c05ce",
+    "a16047aaeba4cb76129bf8d3378115c471f1e9e550ce3b61205787a46e68d2c1",
+    "bca6c26e406f27d14ac1bf97257b405f63f7b9b2a51e0eb5000835c2ea56d68e",
     "57c3ccfd0fc08ef437fc197f1ddb946e958b6970827a5294696f0098948e9401",
     "6a5591f454c38f256fe8cc91241d41f04b04b15e7ea0012e81bec8f7e148a50b",
-    "bb75e8b56b91791ffa57285895c76bbd384cd521fe56fae86d33a6c1bdd46079",
-    "abd2fe1ca9477d23dc2bb69fe9d6712ab769759ed62c23f26fd9892fcaa60e5d",
-    "f5c1ccae6e86169c5d8aafb253113f41477978d3dcd6272883fc18846c8ad064",
-    "3fc784c2274a2a510d17035f544b4174abc71beb1a19198bc24fffb001a966d1",
-    "dee3f579f77dd31d40fd9676062d68183f37d849dd1b4e9bc71aeb21f3294a6f",
-    "98f929d594bb7d862dc25f5d1df4075937f7c6b67ee620433aca94f925ce9280",
-    "f57a7c58d94e3a255f6a9c471b5f314ef024e4fa7a300bebce81bbe9178493a3",
-    "b6317b6be677c68eaeb7b8811fd92289de2750b0c4ecc8c5bf4121942789382d",
-    "aff363bdc2d2604173d5e52f8e9e0a845dece1cf97b9d8f9f4fae0a64849a589",
-    "dca3fbe174b1693ef8f56558e13ae06ad583fe48711a977e4c44af00fe532000",
-    "20e9733740a9a653ce6da39f736e43b2e779ab6733a87b29deba1b3efad27253",
-    "128c2ebda7c581b53b01d12948af5621871eacd22d74848fcdd1f5a97e3cadee",
-    "2540711d117c06e8b6e769fb49082b5d3dba64b6ca08e4dc848edd077c62a4d0",
-    "93a90d51817d649bdbd4ed4c2641741923c4ce0c77dfa61889644167976f2f5e",
-    "1f0c993af9b25850537405681c4a9f08cdc6513acf3c09a3199a645884f3da4d",
+    "9052573ef6bc5a1d9b490ba350e6cc778e4b8e82507745437d68ce11fa237fba",
     "17505959314ca4c17e678bd9aaac8887eb2f399670f266e38d9df91395b9a19b",
-    "511e5843c553dde5bce13eb5adfc028cf91885d8dc99f81e703acff9923f557f",
-    "73d95534ae0061a1dae471bdb2bed29e4b958af8d9b4ad148439edbccd56e463",
-    "607e658b717417168c0e8787255f2b20659635703b70a50a52f3cfb8315c05ce",
-    "6a1c6e852023c052fbe91d99f7f80c74c3a817769b23c7c3e819db9f0265e165",
-    "ef14dcd0e7057f0042daae5646417ac7823bfb9588f5e4b1f350fd797bfba97b",
-    "494782ca39f98c155e4ee49e41b839b35541f52b76bc231dcaf287352ed863bf",
-    "bd5c5617f9fba4d3df889dfd8c63ac792c08b1f27fe32e88293ea55225861812"
+    "1f0c993af9b25850537405681c4a9f08cdc6513acf3c09a3199a645884f3da4d",
+    "f57a7c58d94e3a255f6a9c471b5f314ef024e4fa7a300bebce81bbe9178493a3",
+    "128c2ebda7c581b53b01d12948af5621871eacd22d74848fcdd1f5a97e3cadee",
+    "a59ee271853e7d61388549b1b10fe38eaedc3e5567ffa8ab0251049dd87b80ae",
+    "aff363bdc2d2604173d5e52f8e9e0a845dece1cf97b9d8f9f4fae0a64849a589",
+    "7801de5691cd71cce58769c6a72431c9f7fe5267f792682e4b343a83bb3ee322",
+    "f5c1ccae6e86169c5d8aafb253113f41477978d3dcd6272883fc18846c8ad064",
+    "c76e7a17ac450f2dc0d763763c8ff9a0f571fd3276cd4f0497e4715c34ee5238",
+    "1a273823f34cec71993b6ab078c2e794a03c222b5466e10faa50900bf841d596",
+    "0c5944295b1ad6ec438570ab20f39f344856f49ee8927389d9172839021bd876"
   ],
   "vt_results": [
+    {
+      "sha256": "a59ee271853e7d613885",
+      "sha_short": "a59ee271853e7d613885…",
+      "url": "https://bazaar.abuse.ch/sample/a59ee271853e7d61388549b1b10fe38eaedc3e5567ffa8ab0251049dd87b80ae/",
+      "detected": 7,
+      "total": 73,
+      "rate_pct": 9.6,
+      "rate": 0.096,
+      "rate_color": "#ff4444",
+      "quality": "⚠️ KAUM ERKANNT",
+      "defender": "✗ **NEIN** – nicht erkannt",
+      "engines": [
+        {
+          "engine": "DrWeb",
+          "result": "Linux.BackDoor.Vision.161"
+        },
+        {
+          "engine": "ESET-NOD32",
+          "result": "Linux/DDoS.Agent.JR trojan"
+        },
+        {
+          "engine": "Kaspersky",
+          "result": "HEUR:Trojan.Linux.Agent.zb"
+        },
+        {
+          "engine": "Microsoft 🛡️",
+          "result": "Trojan:Script/Wacatac.B!ml"
+        },
+        {
+          "engine": "Rising",
+          "result": "Backdoor.Mirai/Linux!1.14E0C (CLASSIC)"
+        },
+        {
+          "engine": "Tamiza",
+          "result": "Trojan:Linux/IotBotnet.T3"
+        },
+        {
+          "engine": "huorong",
+          "result": "Trojan/Linux.Mirai.kx"
+        }
+      ],
+      "is_weekly": false
+    },
+    {
+      "sha256": "0c5944295b1ad6ec4385",
+      "sha_short": "0c5944295b1ad6ec4385…",
+      "url": "https://bazaar.abuse.ch/sample/0c5944295b1ad6ec438570ab20f39f344856f49ee8927389d9172839021bd876/",
+      "detected": 25,
+      "total": 73,
+      "rate_pct": 34.2,
+      "rate": 0.342,
+      "rate_color": "#ffcc00",
+      "quality": "🟡 SCHWACH ERKANNT",
+      "defender": "✗ **NEIN** – nicht erkannt",
+      "engines": [
+        {
+          "engine": "AVG",
+          "result": "ELF:Agent-AYQ [Trj]"
+        },
+        {
+          "engine": "Antiy-AVL",
+          "result": "Trojan/Linux.Multiverze"
+        },
+        {
+          "engine": "Avast",
+          "result": "ELF:Agent-AYQ [Trj]"
+        },
+        {
+          "engine": "Avast-Mobile",
+          "result": "ELF:Gafgyt-KS [Trj]"
+        },
+        {
+          "engine": "Avira",
+          "result": "TR/LINUX.Agent.AYQ"
+        },
+        {
+          "engine": "ClamAV",
+          "result": "Unix.Trojan.Mirai-10058997-0"
+        },
+        {
+          "engine": "Cynet",
+          "result": "Malicious (score: 99)"
+        },
+        {
+          "engine": "DrWeb",
+          "result": "Linux.Mirai.10808"
+        },
+        {
+          "engine": "ESET-NOD32",
+          "result": "Linux/Mirai.FTI trojan"
+        },
+        {
+          "engine": "Elastic",
+          "result": "Linux.Trojan.Gafgyt"
+        },
+        {
+          "engine": "F-Secure",
+          "result": "Trojan.TR/LINUX.Agent.AYQ"
+        },
+        {
+          "engine": "Google",
+          "result": "Detected"
+        },
+        {
+          "engine": "Ikarus",
+          "result": "Trojan.Linux.Mirai"
+        },
+        {
+          "engine": "Kaspersky",
+          "result": "HEUR:Backdoor.Linux.Mirai.h"
+        },
+        {
+          "engine": "MaxSecure",
+          "result": "linux.gafgyt.181120.a.YR"
+        },
+        {
+          "engine": "Microsoft 🛡️",
+          "result": "Trojan:Script/Wacatac.B!ml"
+        },
+        {
+          "engine": "Rising",
+          "result": "Backdoor.Mirai/Linux!1.14387 (CLASSIC)"
+        },
+        {
+          "engine": "SentinelOne",
+          "result": "Static AI - Malicious ELF"
+        },
+        {
+          "engine": "Skyhigh",
+          "result": "Linux/Mirai-FROZ!57745045580B"
+        },
+        {
+          "engine": "Sophos",
+          "result": "Linux/DDoS-FP"
+        },
+        {
+          "engine": "Symantec",
+          "result": "Linux.Mirai!g2"
+        },
+        {
+          "engine": "Tamiza",
+          "result": "ML:Linux/Generic.T5"
+        },
+        {
+          "engine": "TrellixENS",
+          "result": "Linux/Mirai-FROZ!57745045580B"
+        },
+        {
+          "engine": "ZoneAlarm",
+          "result": "Linux/DDoS-FP"
+        },
+        {
+          "engine": "huorong",
+          "result": "Trojan/Linux.Mirai.b"
+        }
+      ],
+      "is_weekly": false
+    },
+    {
+      "sha256": "b557cabd8bbe3b1ec801",
+      "sha_short": "b557cabd8bbe3b1ec801…",
+      "url": "https://bazaar.abuse.ch/sample/b557cabd8bbe3b1ec801614801c010c239735f94b7b37d740fe48b1a978ba6ec/",
+      "detected": 22,
+      "total": 73,
+      "rate_pct": 30.1,
+      "rate": 0.301,
+      "rate_color": "#ffcc00",
+      "quality": "🟡 SCHWACH ERKANNT",
+      "defender": "✓ **JA** – `Gen:Variant.Linux.Mirai.33`",
+      "engines": [
+        {
+          "engine": "ALYac",
+          "result": "Gen:Variant.Linux.Mirai.33"
+        },
+        {
+          "engine": "AVG",
+          "result": "ELF:Mirai-CHM [Bot]"
+        },
+        {
+          "engine": "Arcabit",
+          "result": "Trojan.Linux.Mirai.33"
+        },
+        {
+          "engine": "Avast",
+          "result": "ELF:Mirai-CHM [Bot]"
+        },
+        {
+          "engine": "Avast-Mobile",
+          "result": "ELF:Mirai-CQU [Trj]"
+        },
+        {
+          "engine": "Avira",
+          "result": "TR/LINUX.Mirai.CHM"
+        },
+        {
+          "engine": "BitDefender 🛡️",
+          "result": "Gen:Variant.Linux.Mirai.33"
+        },
+        {
+          "engine": "CTX",
+          "result": "elf.unknown.mirai"
+        },
+        {
+          "engine": "Cynet",
+          "result": "Malicious (score: 99)"
+        },
+        {
+          "engine": "Emsisoft",
+          "result": "Gen:Variant.Linux.Mirai.33 (B)"
+        },
+        {
+          "engine": "F-Secure",
+          "result": "Trojan.TR/LINUX.Mirai.CHM"
+        },
+        {
+          "engine": "GData",
+          "result": "Gen:Variant.Linux.Mirai.33"
+        },
+        {
+          "engine": "Lionic",
+          "result": "Trojan.Linux.Generic.4!c"
+        },
+        {
+          "engine": "McAfeeD",
+          "result": "ti!B557CABD8BBE"
+        },
+        {
+          "engine": "MicroWorld-eScan",
+          "result": "Gen:Variant.Linux.Mirai.33"
+        },
+        {
+          "engine": "Rising",
+          "result": "Backdoor.Mirai/Linux!1.141B6 (CLASSIC)"
+        },
+        {
+          "engine": "Sophos",
+          "result": "Mal/Generic-S"
+        },
+        {
+          "engine": "Tamiza",
+          "result": "Trojan:Linux/IotBotnet.T3"
+        },
+        {
+          "engine": "Tencent",
+          "result": "Linux.Trojan.Linux.Dplw"
+        },
+        {
+          "engine": "VIPRE",
+          "result": "Gen:Variant.Linux.Mirai.33"
+        },
+        {
+          "engine": "alibabacloud",
+          "result": "DDoS:Linux/Mirai.CTW"
+        },
+        {
+          "engine": "huorong",
+          "result": "Trojan/Linux.CoinMiner.bk"
+        }
+      ],
+      "is_weekly": false
+    },
     {
       "sha256": "9052573ef6bc5a1d9b49",
       "sha_short": "9052573ef6bc5a1d9b49…",
@@ -489,24 +783,24 @@
           "result": "Trojan:Win/Generik.NWXA!PC"
         },
         {
-          "engine": "15:09 | [36c7dca83cd1…](https://bazaar.abuse.ch/sample/36c7dca83cd1f1b63a4a2936500b4727bdb30ea9d05a7d62ab75d7068d69ac95/)",
+          "engine": "22:51 | [bffef9b934dc…](https://bazaar.abuse.ch/sample/bffef9b934dc1fe5e887b6cf96c56d0a39b49b05bb20718896a29b4fbd9184e6/)",
           "result": "exe"
         },
         {
-          "engine": "15:09 | [511e5843c553…](https://bazaar.abuse.ch/sample/511e5843c553dde5bce13eb5adfc028cf91885d8dc99f81e703acff9923f557f/)",
+          "engine": "22:44 | [e7b99566b9bf…](https://bazaar.abuse.ch/sample/e7b99566b9bf32895ed581c016f67b69553010471d994f55763a558443dee070/)",
           "result": "exe"
         },
         {
-          "engine": "15:09 | [6a1c6e852023…](https://bazaar.abuse.ch/sample/6a1c6e852023c052fbe91d99f7f80c74c3a817769b23c7c3e819db9f0265e165/)",
-          "result": "exe"
+          "engine": "22:42 | [94088e3a42ca…](https://bazaar.abuse.ch/sample/94088e3a42ca303f09e8b1f10a89f46600b2178d7883cfa0f3c9a93319e86d48/)",
+          "result": "zip"
         },
         {
-          "engine": "15:09 | [bb75e8b56b91…](https://bazaar.abuse.ch/sample/bb75e8b56b91791ffa57285895c76bbd384cd521fe56fae86d33a6c1bdd46079/)",
-          "result": "exe"
+          "engine": "22:40 | [7801de5691cd…](https://bazaar.abuse.ch/sample/7801de5691cd71cce58769c6a72431c9f7fe5267f792682e4b343a83bb3ee322/)",
+          "result": "js"
         },
         {
-          "engine": "15:09 | [73d95534ae00…](https://bazaar.abuse.ch/sample/73d95534ae0061a1dae471bdb2bed29e4b958af8d9b4ad148439edbccd56e463/)",
-          "result": "exe"
+          "engine": "22:39 | [94b34d8c3fd4…](https://bazaar.abuse.ch/sample/94b34d8c3fd49fc6669cc89aae79e8f3974a438948d73a3c02a217f83c9cd985/)",
+          "result": "hta"
         }
       ],
       "is_weekly": false
@@ -533,8 +827,8 @@
       "engine": "Microsoft",
       "score": 0.811,
       "score_pct": "81.1%",
-      "detected": 6753,
-      "seen": 8327,
+      "detected": 6755,
+      "seen": 8331,
       "is_mandatory": true
     },
     {
@@ -549,16 +843,16 @@
       "engine": "ESET-NOD32",
       "score": 0.775,
       "score_pct": "77.5%",
-      "detected": 6451,
-      "seen": 8327,
+      "detected": 6454,
+      "seen": 8331,
       "is_mandatory": false
     },
     {
       "engine": "Kaspersky",
       "score": 0.753,
       "score_pct": "75.3%",
-      "detected": 6268,
-      "seen": 8326,
+      "detected": 6270,
+      "seen": 8330,
       "is_mandatory": false
     },
     {
@@ -573,16 +867,16 @@
       "engine": "Google",
       "score": 0.713,
       "score_pct": "71.3%",
-      "detected": 5932,
-      "seen": 8323,
+      "detected": 5933,
+      "seen": 8327,
       "is_mandatory": false
     },
     {
       "engine": "Rising",
       "score": 0.686,
       "score_pct": "68.6%",
-      "detected": 5709,
-      "seen": 8327,
+      "detected": 5713,
+      "seen": 8331,
       "is_mandatory": false
     },
     {
@@ -590,47 +884,47 @@
       "score": 0.661,
       "score_pct": "66.1%",
       "detected": 5502,
-      "seen": 8322,
+      "seen": 8326,
       "is_mandatory": false
     },
     {
       "engine": "Tencent",
       "score": 0.653,
       "score_pct": "65.3%",
-      "detected": 5292,
-      "seen": 8101,
+      "detected": 5293,
+      "seen": 8105,
       "is_mandatory": false
     },
     {
       "engine": "AVG",
       "score": 0.648,
       "score_pct": "64.8%",
-      "detected": 5393,
-      "seen": 8322,
+      "detected": 5395,
+      "seen": 8326,
       "is_mandatory": false
     },
     {
       "engine": "Avast",
       "score": 0.648,
       "score_pct": "64.8%",
-      "detected": 5393,
-      "seen": 8323,
+      "detected": 5395,
+      "seen": 8327,
       "is_mandatory": false
     },
     {
       "engine": "huorong",
       "score": 0.612,
       "score_pct": "61.2%",
-      "detected": 5094,
-      "seen": 8318,
+      "detected": 5097,
+      "seen": 8322,
       "is_mandatory": false
     },
     {
       "engine": "McAfeeD",
-      "score": 0.611,
-      "score_pct": "61.1%",
-      "detected": 5080,
-      "seen": 8319,
+      "score": 0.61,
+      "score_pct": "61.0%",
+      "detected": 5081,
+      "seen": 8323,
       "is_mandatory": false
     },
     {
@@ -638,39 +932,39 @@
       "score": 0.598,
       "score_pct": "59.8%",
       "detected": 4981,
-      "seen": 8325,
+      "seen": 8329,
       "is_mandatory": false
     },
     {
       "engine": "Elastic",
       "score": 0.587,
       "score_pct": "58.7%",
-      "detected": 4890,
-      "seen": 8326,
+      "detected": 4892,
+      "seen": 8330,
       "is_mandatory": false
     },
     {
       "engine": "Cynet",
       "score": 0.576,
       "score_pct": "57.6%",
-      "detected": 4796,
-      "seen": 8326,
+      "detected": 4798,
+      "seen": 8330,
       "is_mandatory": false
     },
     {
       "engine": "GData",
       "score": 0.574,
       "score_pct": "57.4%",
-      "detected": 4782,
-      "seen": 8327,
+      "detected": 4784,
+      "seen": 8331,
       "is_mandatory": false
     },
     {
       "engine": "F-Secure",
-      "score": 0.569,
-      "score_pct": "56.9%",
-      "detected": 4734,
-      "seen": 8327,
+      "score": 0.568,
+      "score_pct": "56.8%",
+      "detected": 4736,
+      "seen": 8331,
       "is_mandatory": false
     }
   ],
