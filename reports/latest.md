@@ -1,4 +1,4 @@
-# MalwareBazaar – 31.12.2026 12:00 UTC
+# MalwareBazaar – 31.12.2026 19:46 UTC
 
 Dieser Run hat **100 neue Samples** gefunden (von 100 geprüft).
 
@@ -11,42 +11,36 @@ Dieser Run hat **100 neue Samples** gefunden (von 100 geprüft).
 | | |
 |---|---|
 | Neue Samples | **101** |
-| Kritisch (≥75) | **67** |
-| Höchster Score | **96.4/100** – a09267d29f96c96c… |
-| Häufigste Familie | **unbekannt** (65x) |
-| Häufigster Typ | **elf** (49x) |
+| Kritisch (≥75) | **78** |
+| Höchster Score | **89.3/100** – f5453729d318b2d5… |
+| Häufigste Familie | **unbekannt** (51x) |
+| Häufigster Typ | **elf** (48x) |
 | Hauptplattform | **Linux** |
-| VT-angereichert | 4 Samples |
-| MITRE gemappt | 24 Samples |
-| Ø Dateigröße | 9.66 MB (σ=20.36) |
+| VT-angereichert | 3 Samples |
+| MITRE gemappt | 55 Samples |
+| Ø Dateigröße | 12.22 MB (σ=22.70) |
 
 ## Dateitypen
 
 | Typ | Anzahl | Anteil |
 |-----|--------|--------|
-| `elf` | 49 | 48.5%  █████████ |
-| `apk` | 35 | 34.7%  ██████ |
-| `exe` | 5 | 5.0%   |
-| `js` | 3 | 3.0%   |
+| `elf` | 48 | 47.5%  █████████ |
+| `apk` | 30 | 29.7%  █████ |
+| `exe` | 17 | 16.8%  ███ |
 | `sh` | 3 | 3.0%   |
-| `dll` | 2 | 2.0%   |
+| `doc` | 1 | 1.0%   |
 | `zip` | 1 | 1.0%   |
 | `msi` | 1 | 1.0%   |
-| `bat` | 1 | 1.0%   |
-| `hta` | 1 | 1.0%   |
 
 ## Familien / Signaturen
 
 | # | Familie | Anzahl | Anteil |
 |---|---------|--------|--------|
-| 1 | unbekannt | 65 | 64.4% |
-| 2 | Mirai | 23 | 22.8% |
-| 3 | Prometei | 6 | 5.9% |
-| 4 | WannaCry | 2 | 2.0% |
-| 5 | RevStealer | 2 | 2.0% |
-| 6 | Adware ( 00533fc61 ) | 1 | 1.0% |
-| 7 | Hajime | 1 | 1.0% |
-| 8 | ELF:Downloader-BP [Trj] | 1 | 1.0% |
+| 1 | unbekannt | 51 | 50.5% |
+| 2 | Mirai | 43 | 42.6% |
+| 3 | njrat | 5 | 5.0% |
+| 4 | RemusStealer | 1 | 1.0% |
+| 5 | RevStealer | 1 | 1.0% |
 
 ## Klassifikation
 
@@ -54,16 +48,14 @@ Dieser Run hat **100 neue Samples** gefunden (von 100 geprüft).
 
 | Kategorie | Anzahl | Anteil | Konfidenz |
 |-----------|--------|--------|-----------|
-| RAT | 37 | 36.6% | 75% |
-| Linux-Malware | 24 | 23.8% | 45% |
-| Botnet/IoT | 24 | 23.8% | 94% |
-| Infostealer | 4 | 4.0% | 75% |
-| Skript/Dropper | 3 | 3.0% | 35% |
-| Loader | 2 | 2.0% | 70% |
-| Ransomware | 2 | 2.0% | 95% |
-| Windows-Malware | 2 | 2.0% | 35% |
-| Andere / Unbekannt | 2 | 2.0% | 20% |
-| Post-Exploitation | 1 | 1.0% | 75% |
+| Botnet/IoT | 43 | 42.6% | 95% |
+| RAT | 35 | 34.7% | 78% |
+| Windows-Malware | 11 | 10.9% | 35% |
+| Linux-Malware | 5 | 5.0% | 45% |
+| Andere / Unbekannt | 3 | 3.0% | 20% |
+| Infostealer | 2 | 2.0% | 75% |
+| Maldoc | 1 | 1.0% | 35% |
+| Cryptominer | 1 | 1.0% | 75% |
 
 ## Risiko-Score
 
@@ -73,25 +65,25 @@ Dieser Run hat **100 neue Samples** gefunden (von 100 geprüft).
 
 | Level | Samples | Anteil |
 |-------|---------|--------|
-| 🔴 KRITISCH | 67 | 66.3% |
+| 🔴 KRITISCH | 78 | 77.2% |
 | 🟠 HOCH | 3 | 3.0% |
-| 🟡 MITTEL | 29 | 28.7% |
-| 🟢 NIEDRIG | 2 | 2.0% |
+| 🟡 MITTEL | 17 | 16.8% |
+| 🟢 NIEDRIG | 3 | 3.0% |
 
 **Top 10 nach Score:**
 
 | SHA256 | Familie | Kat. | Score | Level | VT-Rate | Erkennungsqualität | Defender |
 |--------|---------|------|-------|-------|---------|-------------------|----------|
-| [a09267d29f96c9…](https://bazaar.abuse.ch/sample/a09267d29f96c96cdae515723511affadecdf4210b4842ad142a25fc445b9946/) | WannaCry | Ransomware | **96.4** | 🔴 KRITISCH | – | – | ? |
-| [042889c7d19b1c…](https://bazaar.abuse.ch/sample/042889c7d19b1c7aec30d171c1e147953907146ff5eb81e3bfc29ca83e962658/) | WannaCry | Ransomware | **96.4** | 🔴 KRITISCH | – | – | ? |
-| [9f49bcd0f85f19…](https://bazaar.abuse.ch/sample/9f49bcd0f85f1904fa3654cfaab3313be4a32f64a126b5cf087fc6d2ac5570c0/) | unbekannt | Post-Exploitat | **86.6** | 🔴 KRITISCH | – | – | ? |
-| [79d8f765a4e0dd…](https://bazaar.abuse.ch/sample/79d8f765a4e0ddc42b021a0dfc5bcd15cdd7a2be93effd5ea4d8228b5ffe5e01/) | Mirai | Botnet/IoT | **84.2** | 🔴 KRITISCH | – | – | ? |
-| [87fbbf65d3ac80…](https://bazaar.abuse.ch/sample/87fbbf65d3ac80bde2d8b67812a93cdd481fbdbe78920ec7c79d80fcd2634c28/) | Mirai | Botnet/IoT | **84.0** | 🔴 KRITISCH | – | – | ? |
-| [4c15e0c2a3b35e…](https://bazaar.abuse.ch/sample/4c15e0c2a3b35e1dd4b394fb78a6b403a978004a38cb032c25b4a5585b7275f7/) | Mirai | Botnet/IoT | **84.0** | 🔴 KRITISCH | – | – | ? |
-| [c451996ae79a89…](https://bazaar.abuse.ch/sample/c451996ae79a8939ce2f486883cd7edaa4da5af5c22b9c376c0eb323258b1ff9/) | Mirai | Botnet/IoT | **84.0** | 🔴 KRITISCH | – | – | ? |
-| [17a2578baa3a9f…](https://bazaar.abuse.ch/sample/17a2578baa3a9f071a32e35fd946992ae1507a6471f4ad7bc6d24db94f21662f/) | Mirai | Botnet/IoT | **84.0** | 🔴 KRITISCH | – | – | ? |
-| [ed2c8806cbe4c0…](https://bazaar.abuse.ch/sample/ed2c8806cbe4c070002277d29d472dc2390829fe3c9154848274e88475171752/) | Mirai | Botnet/IoT | **83.6** | 🔴 KRITISCH | – | – | ? |
-| [d3ff5e0069b7bd…](https://bazaar.abuse.ch/sample/d3ff5e0069b7bd4294fbd27c3e8579140e88df04f3b494a06598bbb242d63cbf/) | Mirai | Botnet/IoT | **83.6** | 🔴 KRITISCH | – | – | ? |
+| [f5453729d318b2…](https://bazaar.abuse.ch/sample/f5453729d318b2d5091342f2180f12a623f2192be71378618309c466650c95d4/) | njrat | RAT | **89.3** | 🔴 KRITISCH | – | – | ? |
+| [ad01ebd512744a…](https://bazaar.abuse.ch/sample/ad01ebd512744a74d99cc0a987be797781edf3b71c8b394ab8fc941f718587bf/) | njrat | RAT | **89.0** | 🔴 KRITISCH | – | – | ? |
+| [5819137a2f719b…](https://bazaar.abuse.ch/sample/5819137a2f719b101faaf9f36313f14a63a7246a39555cbe6896c9e16874baae/) | njrat | RAT | **88.8** | 🔴 KRITISCH | – | – | ? |
+| [4debac4c0f7bbf…](https://bazaar.abuse.ch/sample/4debac4c0f7bbf38054f631cd4a9c651493e349c777c08b94ba9a8ea25a76af4/) | Mirai | Botnet/IoT | **84.5** | 🔴 KRITISCH | – | – | ? |
+| [a294bfe07a9bd7…](https://bazaar.abuse.ch/sample/a294bfe07a9bd7992fed96e4ef4de42d0c127eea3d550ad7ec436f7d170ee866/) | Mirai | Botnet/IoT | **84.4** | 🔴 KRITISCH | – | – | ? |
+| [0aeca6cb680b12…](https://bazaar.abuse.ch/sample/0aeca6cb680b1216ecd874118d690ffd66651c7d156c67e7826aaa62f13e659c/) | Mirai | Botnet/IoT | **84.4** | 🔴 KRITISCH | – | – | ? |
+| [1921d1f6c9748d…](https://bazaar.abuse.ch/sample/1921d1f6c9748df007b7a96af91f6817334a7edf5be1306ff83cc4306095ad6e/) | Mirai | Botnet/IoT | **84.4** | 🔴 KRITISCH | – | – | ? |
+| [3d0978c3561cbc…](https://bazaar.abuse.ch/sample/3d0978c3561cbcce5c056b6d727db0bea2c7fefb229007e17f1bd71e724dbe1b/) | Mirai | Botnet/IoT | **84.4** | 🔴 KRITISCH | – | – | ? |
+| [b02509757a5324…](https://bazaar.abuse.ch/sample/b02509757a532450971efe9765c686d19f2604fe7b6fa259ceb883757c2458c9/) | Mirai | Botnet/IoT | **84.4** | 🔴 KRITISCH | – | – | ? |
+| [e4cb791751d6fd…](https://bazaar.abuse.ch/sample/e4cb791751d6fdf2a682c8d43255681ea490fa18040496bc89c187a145fd4113/) | Mirai | Botnet/IoT | **84.4** | 🔴 KRITISCH | – | – | ? |
 
 ### VT-Erkennung: Was bedeutet die Rate?
 
@@ -109,70 +101,97 @@ Dieser Run hat **100 neue Samples** gefunden (von 100 geprüft).
 > Basiert auf allen bisher gesehenen VT-Ergebnissen.
 > **Microsoft Defender** ist Pflicht-Check — wird immer explizit ausgewiesen.
 
-**Microsoft Defender (Pflicht-Check):** 80.9% Erkennungsrate (6923/8553 Samples erkannt)
+**Microsoft Defender (Pflicht-Check):** 80.9% Erkennungsrate (6925/8556 Samples erkannt)
 
 | # | Engine | Erkennungsrate | Erkannt / Gesehen |
 |---|--------|----------------|-------------------|
 | 1 | FireEye | 92.3% | 24/26 |
 | 2 | MAX | 81.8% | 9/11 |
-| 3 | Microsoft 🛡️ | 80.9% | 6923/8553 |
+| 3 | Microsoft 🛡️ | 80.9% | 6925/8556 |
 | 4 | McAfee-GW-Edition | 80.0% | 4/5 |
-| 5 | ESET-NOD32 | 77.4% | 6617/8553 |
+| 5 | ESET-NOD32 | 77.4% | 6620/8556 |
 | 6 | Ad-Aware | 75.0% | 3/4 |
-| 7 | Kaspersky | 74.6% | 6384/8552 |
-| 8 | Google | 71.3% | 6095/8549 |
-| 9 | Tamiza | 68.8% | 174/253 |
-| 10 | Rising | 68.6% | 5865/8553 |
-| 11 | Varist | 65.9% | 5634/8548 |
-| 12 | Tencent | 64.9% | 5405/8327 |
-| 13 | Avast | 64.7% | 5528/8549 |
-| 14 | AVG | 64.7% | 5528/8548 |
-| 15 | huorong | 61.2% | 5225/8544 |
+| 7 | Kaspersky | 74.6% | 6386/8555 |
+| 8 | Google | 71.3% | 6098/8552 |
+| 9 | Tamiza | 69.1% | 177/256 |
+| 10 | Rising | 68.6% | 5868/8556 |
+| 11 | Varist | 65.9% | 5636/8551 |
+| 12 | Tencent | 64.9% | 5407/8330 |
+| 13 | Avast | 64.7% | 5531/8552 |
+| 14 | AVG | 64.7% | 5531/8551 |
+| 15 | huorong | 61.2% | 5227/8547 |
 
 ## Betroffene Plattformen
 
 | Plattform | Samples | Anteil |
 |-----------|---------|--------|
 | 🐧 Linux | 52 | 51.5% |
-| 🤖 Android | 35 | 34.7% |
-| 🪟 Windows | 10 | 9.9% |
-| 📦 Archiv | 3 | 3.0% |
-| ❓ Unbekannt | 1 | 1.0% |
+| 🤖 Android | 30 | 29.7% |
+| 🪟 Windows | 18 | 17.8% |
+| 📄 Dokument | 1 | 1.0% |
 
 ## Infektionsvektoren
 
 | Vektor | Samples | Anteil |
 |--------|---------|--------|
-| Unbekannt / nicht bestimmbar | 59 | 58.4% |
-| APK-Sideloading | 35 | 34.7% |
-| Drive-By / Exploit-Kit | 3 | 3.0% |
-| Exploit / N-Day | 2 | 2.0% |
-| Trojanisierte Software | 1 | 1.0% |
-| MaaS-Loader | 1 | 1.0% |
+| Unbekannt / nicht bestimmbar | 68 | 67.3% |
+| APK-Sideloading | 30 | 29.7% |
+| Trojanisierte Software | 2 | 2.0% |
+| Phishing / E-Mail-Anhang | 1 | 1.0% |
 
 ## Herkunftsländer
 
 | # | Land | Samples | Anteil |
 |---|------|---------|--------|
-| 1 | 🇺🇸 US | 68 | 67.3% |
-| 2 | 🇩🇪 DE | 22 | 21.8% |
-| 3 | 🇫🇷 FR | 5 | 5.0% |
-| 4 | 🌐 TW | 2 | 2.0% |
-| 5 | 🌐 MY | 1 | 1.0% |
-| 6 | 🇨🇿 CZ | 1 | 1.0% |
-| 7 | 🇳🇱 NL | 1 | 1.0% |
-| 8 | 🌐 Unbekannt | 1 | 1.0% |
+| 1 | 🇺🇸 US | 45 | 44.6% |
+| 2 | 🇩🇪 DE | 37 | 36.6% |
+| 3 | 🇨🇭 CH | 7 | 6.9% |
+| 4 | 🇳🇱 NL | 5 | 5.0% |
+| 5 | 🇭🇺 HU | 3 | 3.0% |
+| 6 | 🇧🇷 BR | 1 | 1.0% |
+| 7 | 🇬🇧 GB | 1 | 1.0% |
+| 8 | 🇫🇷 FR | 1 | 1.0% |
+| 9 | 🌐 Unbekannt | 1 | 1.0% |
 
 ## MITRE ATT&CK
 
-> 24 von 101 Samples konnten auf MITRE-Techniken gemappt werden.
+> 55 von 101 Samples konnten auf MITRE-Techniken gemappt werden.
 
 | Taktik | Betroffene Samples |
 |--------|-------------------|
-| Initial Access | 24 |
-| Lateral Movement | 24 |
+| Initial Access | 43 |
+| Lateral Movement | 43 |
+| Collection | 11 |
+| Credential Access | 6 |
+| Exfiltration | 6 |
+| Command and Control | 5 |
+| Impact | 1 |
 
-<details><summary>79d8f765a4e0ddc42b02… – Mirai | 🔴 KRITISCH 84.2/100</summary>
+<details><summary>f5453729d318b2d50913… – njrat | 🔴 KRITISCH 89.3/100</summary>
+
+| Taktik | Technik | Name |
+|--------|---------|------|
+| Command and Control | [T1095](https://attack.mitre.org/techniques/T1095/) | Non-Application Layer Protocol |
+| Collection | [T1056](https://attack.mitre.org/techniques/T1056/) | Input Capture |
+
+</details>
+<details><summary>ad01ebd512744a74d99c… – njrat | 🔴 KRITISCH 89.0/100</summary>
+
+| Taktik | Technik | Name |
+|--------|---------|------|
+| Command and Control | [T1095](https://attack.mitre.org/techniques/T1095/) | Non-Application Layer Protocol |
+| Collection | [T1056](https://attack.mitre.org/techniques/T1056/) | Input Capture |
+
+</details>
+<details><summary>5819137a2f719b101faa… – njrat | 🔴 KRITISCH 88.8/100</summary>
+
+| Taktik | Technik | Name |
+|--------|---------|------|
+| Command and Control | [T1095](https://attack.mitre.org/techniques/T1095/) | Non-Application Layer Protocol |
+| Collection | [T1056](https://attack.mitre.org/techniques/T1056/) | Input Capture |
+
+</details>
+<details><summary>4debac4c0f7bbf38054f… – Mirai | 🔴 KRITISCH 84.5/100</summary>
 
 | Taktik | Technik | Name |
 |--------|---------|------|
@@ -180,7 +199,7 @@ Dieser Run hat **100 neue Samples** gefunden (von 100 geprüft).
 | Lateral Movement | [T1210](https://attack.mitre.org/techniques/T1210/) | Exploitation of Remote Services |
 
 </details>
-<details><summary>87fbbf65d3ac80bde2d8… – Mirai | 🔴 KRITISCH 84.0/100</summary>
+<details><summary>a294bfe07a9bd7992fed… – Mirai | 🔴 KRITISCH 84.4/100</summary>
 
 | Taktik | Technik | Name |
 |--------|---------|------|
@@ -194,129 +213,139 @@ Dieser Run hat **100 neue Samples** gefunden (von 100 geprüft).
 > **Farblogik:** 🔴 ROT = kaum erkannt (evasiv/gefährlich), 🟢 GRÜN = breit erkannt
 > **VT-Fokus:** Windows Office (doc/docx/xls/xlsx), ELF (Linux), Windows-PE (exe/dll)
 
-### [ea3e6ec63587232ea104…](https://bazaar.abuse.ch/sample/ea3e6ec63587232ea1046c04d956a9ab71ad6a7fa32ae2ed649fb838bc43d581/)
+### [a4860f53e2f8cabd4124…](https://bazaar.abuse.ch/sample/a4860f53e2f8cabd41248b56342c504e25ec190ca7a6c4b6435851c4967aaebd/)
 
-- **Familie:** Adware ( 00533fc61 )
-- **Erkannt von:** 13 von 74 Engines (17.6%)
-- **Erkennungsqualität:** 🟡 SCHWACH ERKANNT
-- **Häufigster Name:** Adware ( 00533fc61 )
-- **VT-Reputation:** -12
-- **Microsoft Defender:** ✗ **NEIN** – nicht erkannt
-
-**Erkennende Engines (13/74):**
-
-| Engine | Erkannter Name |
-|--------|----------------|
-| AVG | `Win64:MalwareX-gen [Trj]` |
-| Avast | `Win64:MalwareX-gen [Trj]` |
-| Avira | `TR/W64.MalwareX` |
-| DrWeb | `Program.Unwanted.890` |
-| ESET-NOD32 | `Win32/Tencent.M potentially unwanted application` |
-| F-Secure | `Trojan.TR/W64.MalwareX` |
-| Google | `Detected` |
-| Ikarus | `Trojan.Win64.Silverfox` |
-| K7AntiVirus | `Adware ( 00533fc61 )` |
-| K7GW | `Adware ( 00533fc61 )` |
-| Kaspersky | `HEUR:Trojan.Win64.Silverfox.gen` |
-| Rising | `Malware.SwollenFile!1.E38A (CLASSIC)` |
-| Zillya | `Trojan.BlackCRTD.Win32.8267` |
-
-### [d162371b5d59eda4b08a…](https://bazaar.abuse.ch/sample/d162371b5d59eda4b08a4e13b89d090fba1c12fbb853a77f33211b8667a21ab6/)
-
-- **Familie:** Mirai
-- **Erkannt von:** 41 von 75 Engines (54.7%)
-- **Erkennungsqualität:** 🟠 MÄSSIG ERKANNT
-- **Häufigster Name:** Linux.Mozi.P
+- **Familie:** njrat
+- **Erkannt von:** 53 von 74 Engines (71.6%)
+- **Erkennungsqualität:** ✅ GUT ERKANNT
+- **Häufigster Name:** Gen:Heur.MSIL.Krypt.!cdmip!.2
 - **VT-Reputation:** -11
-- **Microsoft Defender:** ✓ **JA** – `Linux.Mozi.P`
+- **Microsoft Defender:** ✓ **JA** – `Gen:Heur.MSIL.Krypt.!cdmip!.2`
 
-**Erkennende Engines (41/75):**
+**Erkennende Engines (53/74):**
 
 | Engine | Erkannter Name |
 |--------|----------------|
-| ALYac | `Linux.Mozi.P` |
-| AVG | `ELF:Agent-BSC [Cryp]` |
-| AhnLab-V3 | `Trojan/Linux.Mirai.307960` |
-| Antiy-AVL | `Trojan[Backdoor]/Linux.Mirai` |
-| Arcabit | `Linux.Mozi.P` |
-| Avast | `ELF:Agent-BSC [Cryp]` |
-| Avast-Mobile | `ELF:Agent-BSD [Cryp]` |
-| Avira | `EXP/ELF.Agent.L.26` |
-| BitDefender 🛡️ | `Linux.Mozi.P` |
-| CTX | `elf.unknown.mozi` |
-| ClamAV | `Unix.Trojan.Mozi-9840825-0` |
-| Cynet | `Malicious (score: 99)` |
-| DrWeb | `Linux.Packed.2018` |
-| ESET-NOD32 | `Linux/Mozi.A trojan` |
-| Elastic | `Linux.Packer.Patched.UPX` |
-| Emsisoft | `Linux.Mozi.P (B)` |
-| F-Secure | `Exploit.EXP/ELF.Agent.L.26` |
-| Fortinet | `ELF/Mozi.1962!tr` |
-| GData | `Linux.Mozi.P` |
+| APEX | `Malicious` |
+| AVG | `Win32:MalwareX-gen [Klg]` |
+| AhnLab-V3 | `Malware/Gen.RL_Reputation.C4341029` |
+| Antiy-AVL | `Trojan/MSIL.Bladabindi` |
+| Arcabit | `Trojan.MSIL.Krypt.!cdmip!.2` |
+| Avast | `Win32:MalwareX-gen [Klg]` |
+| Avira | `TR/Dropper.Gen` |
+| BitDefender 🛡️ | `Gen:Heur.MSIL.Krypt.!cdmip!.2` |
+| Bkav | `W32.Malware.9A7485D2` |
+| CAT-QuickHeal | `Trojan.MsilFC.S26036257` |
+| CTX | `exe.unknown.msil` |
+| ClamAV | `Win.Packed.njRAT-7445143-0` |
+| CrowdStrike | `win/malicious_confidence_100% (D)` |
+| Cylance | `Unsafe` |
+| DeepInstinct | `MALICIOUS` |
+| DrWeb | `BackDoor.BladabindiNET.10` |
+| ESET-NOD32 | `MSIL/Bladabindi.AZ trojan` |
+| Elastic | `malicious (high confidence)` |
+| Emsisoft | `Gen:Heur.MSIL.Krypt.!cdmip!.2 (B)` |
+| F-Secure | `Trojan.TR/Dropper.Gen` |
+| Fortinet | `MSIL/MALD2.F963!tr` |
+| GData | `Gen:Heur.MSIL.Krypt.!cdmip!.2` |
 | Google | `Detected` |
-| Jiangmin | `Backdoor.Linux.fnqr` |
-| Kaspersky | `HEUR:Backdoor.Linux.Mirai.r` |
-| Lionic | `Trojan.Linux.Mirai.K!c` |
-| McAfeeD | `ti!D162371B5D59` |
-| MicroWorld-eScan | `Linux.Mozi.P` |
-| Microsoft 🛡️ | `Trojan:Linux/Dakkatoni!rfn` |
-| Rising | `Backdoor.Mirai!8.E05B (CLOUD)` |
-| Sangfor | `Trojan.Linux.Save.Generic301` |
-| Skyhigh | `GenericRXPR-AM!267678908AE4` |
-| Sophos | `Mal/Generic-S` |
-| Symantec | `Trojan.Gen.NPE` |
-| Tencent | `Backdoor.Linux.Mirai.wao` |
-| TrellixENS | `GenericRXPR-AM!267678908AE4` |
-| TrendMicro | `TROJ_FRS.0NA103G823` |
-| TrendMicro-HouseCall | `TROJ_FRS.0NA103G823` |
-| VBA32 | `Trojan.Linux.Mozi` |
-| VIPRE | `Linux.Mozi.P` |
-| Varist | `E32/Mirai.AJR` |
-| VirIT | `Linux.Mirai.HGK` |
-| alibabacloud | `DDoS:Linux/mozi.83592073` |
-| huorong | `Trojan/Linux.Mirai.cf` |
+| Ikarus | `Gen.MSIL.Krypt` |
+| K7AntiVirus | `Trojan ( 700000201 )` |
+| K7GW | `Trojan ( 700000201 )` |
+| Kaspersky | `HEUR:Trojan-Spy.MSIL.KeyLogger.gen` |
+| Kingsoft | `malware.kb.c.1000` |
+| Malwarebytes | `Trojan.MalPack` |
+| MaxSecure | `Trojan.W32.251126.NjRAT.c.swat.YR` |
+| McAfeeD | `Trojan:Win/Bladabindi.EBA` |
+| MicroWorld-eScan | `Gen:Heur.MSIL.Krypt.!cdmip!.2` |
+| Microsoft 🛡️ | `Backdoor:MSIL/Bladabindi!atmn` |
+| NANO-Antivirus | `Trojan.Win32.KeyLogger.lhiedu` |
+| Panda | `Trj/GdSda.A` |
+| Rising | `Backdoor.njRAT!1.9E49 (CLASSIC)` |
+| SUPERAntiSpyware | `Trojan.Agent/Generic` |
+| Sangfor | `Trojan.Win32.Save.a` |
+| SentinelOne | `Static AI - Malicious PE` |
+| Skyhigh | `GenericRXKJ-UU!643AA26E478D` |
+| Sophos | `Troj/MSIL-TMU` |
+| Symantec | `ML.Attribute.HighConfidence` |
+| Tamiza | `Backdoor:MSIL/NjRAT.A` |
+| Tencent | `Trojan.Msil.Bladabindi.16009413` |
+| Trapmine | `malicious.moderate.ml.score` |
+| TrellixENS | `GenericRXKJ-UU!643AA26E478D` |
+| TrendMicro-HouseCall | `Trojan.Win32.VSX.PE04CAV` |
+| VBA32 | `Trojan.MSIL.Bladabindi.Heur` |
+| VIPRE | `Gen:Heur.MSIL.Krypt.!cdmip!.2` |
+| Varist | `W32/Bladabindi.HK.gen!Eldorado` |
+| VirIT | `Trojan.Win32.MSIL_Heur.A` |
+| ZoneAlarm | `Troj/MSIL-TMU` |
+| huorong | `Trojan/MSIL.Agent.q` |
 
-### [c1a6d75c34306c2802d1…](https://bazaar.abuse.ch/sample/c1a6d75c34306c2802d17d210e1589f8e79fd2165fcb4d38111006a2c97c5947/)
+### [8225a89ff822fc1f4f9b…](https://bazaar.abuse.ch/sample/8225a89ff822fc1f4f9b1e4c865168a554d7913308ba452dfbbea95e43cff2e6/)
 
-- **Familie:** ELF:Downloader-BP [Trj]
-- **Erkannt von:** 28 von 73 Engines (38.4%)
-- **Erkennungsqualität:** 🟡 SCHWACH ERKANNT
-- **Häufigster Name:** ELF:Downloader-BP [Trj]
+- **Familie:** njrat
+- **Erkannt von:** 53 von 74 Engines (71.6%)
+- **Erkennungsqualität:** ✅ GUT ERKANNT
+- **Häufigster Name:** Gen:Heur.MSIL.Krypt.!cdmip!.2
 - **VT-Reputation:** -11
-- **Microsoft Defender:** ✗ **NEIN** – nicht erkannt
+- **Microsoft Defender:** ✓ **JA** – `Gen:Heur.MSIL.Krypt.!cdmip!.2`
 
-**Erkennende Engines (28/73):**
+**Erkennende Engines (53/74):**
 
 | Engine | Erkannter Name |
 |--------|----------------|
-| AVG | `ELF:Downloader-BP [Trj]` |
-| AhnLab-V3 | `Backdoor/Linux.VShell.XE272` |
-| Antiy-AVL | `Trojan/Linux.SAgnt` |
-| Avast | `ELF:Downloader-BP [Trj]` |
-| Avast-Mobile | `ELF:Downloader-BR [Drp]` |
-| Avira | `TR/LINUX.Downloade.BP` |
-| ClamAV | `Unix.Downloader.Generic-10032902-0` |
-| Cynet | `Malicious (score: 99)` |
-| DrWeb | `Linux.DownLoader.2235` |
-| ESET-NOD32 | `Linux/TrojanDownloader.Agent.IT trojan` |
-| Elastic | `Linux.Generic.Threat` |
-| F-Secure | `Trojan.TR/LINUX.Downloade.BP` |
-| Fortinet | `ELF/Agent.IT!tr` |
+| APEX | `Malicious` |
+| AVG | `Win32:MalwareX-gen [Klg]` |
+| AhnLab-V3 | `Malware/Gen.RL_Reputation.C4341029` |
+| Antiy-AVL | `Trojan/MSIL.Bladabindi` |
+| Arcabit | `Trojan.MSIL.Krypt.!cdmip!.2` |
+| Avast | `Win32:MalwareX-gen [Klg]` |
+| Avira | `TR/Dropper.Gen` |
+| BitDefender 🛡️ | `Gen:Heur.MSIL.Krypt.!cdmip!.2` |
+| Bkav | `W32.Malware.21C918D9` |
+| CAT-QuickHeal | `Trojan.MsilFC.S26036257` |
+| CTX | `exe.unknown.msil` |
+| ClamAV | `Win.Packed.njRAT-7445143-0` |
+| CrowdStrike | `win/malicious_confidence_100% (D)` |
+| Cylance | `Unsafe` |
+| DeepInstinct | `MALICIOUS` |
+| DrWeb | `BackDoor.BladabindiNET.10` |
+| ESET-NOD32 | `MSIL/Bladabindi.AZ trojan` |
+| Elastic | `malicious (high confidence)` |
+| Emsisoft | `Gen:Heur.MSIL.Krypt.!cdmip!.2 (B)` |
+| F-Secure | `Trojan.TR/Dropper.Gen` |
+| Fortinet | `MSIL/MALD2.F963!tr` |
+| GData | `Gen:Heur.MSIL.Krypt.!cdmip!.2` |
 | Google | `Detected` |
-| Ikarus | `Trojan-Downloader.Linux.Agent` |
-| Jiangmin | `Trojan.Linux.drq` |
-| Kaspersky | `HEUR:Trojan.Linux.Agent.pm` |
-| Microsoft 🛡️ | `Trojan:Linux/SAgnt.Q!MTB` |
-| Rising | `Backdoor.VShell/Linux!1.1312B (CLASSIC)` |
-| SentinelOne | `Static AI - Malicious ELF` |
-| Skyhigh | `Downloader-FCQS!91B23CE2828C` |
-| Sophos | `Linux/Dldr-WW` |
-| Tamiza | `Backdoor:Linux/VShell.T1` |
-| Tencent | `Trojan.Linux.Downloader.cbh` |
-| Varist | `E64/Agent.BD.gen!Eldorado` |
-| ZoneAlarm | `Linux/Dldr-WW` |
-| alibabacloud | `Backdoor:Linux/Vshell.client.A` |
-| huorong | `TrojanDownloader/Linux.Agent.bw` |
+| Ikarus | `Gen.MSIL.Krypt` |
+| K7AntiVirus | `Trojan ( 700000201 )` |
+| K7GW | `Trojan ( 700000201 )` |
+| Kaspersky | `HEUR:Trojan-Spy.MSIL.KeyLogger.gen` |
+| Kingsoft | `malware.kb.c.1000` |
+| Malwarebytes | `Trojan.MalPack` |
+| MaxSecure | `Trojan.W32.251126.NjRAT.c.swat.YR` |
+| McAfeeD | `Trojan:Win/Bladabindi.EBA` |
+| MicroWorld-eScan | `Gen:Heur.MSIL.Krypt.!cdmip!.2` |
+| Microsoft 🛡️ | `Backdoor:MSIL/Bladabindi!atmn` |
+| NANO-Antivirus | `Trojan.Win32.KeyLogger.lhiedu` |
+| Panda | `Trj/GdSda.A` |
+| Rising | `Backdoor.njRAT!1.9E49 (CLASSIC)` |
+| SUPERAntiSpyware | `Trojan.Agent/Generic` |
+| Sangfor | `Trojan.Win32.Save.a` |
+| SentinelOne | `Static AI - Malicious PE` |
+| Skyhigh | `GenericRXKJ-UU!1D8897AB1271` |
+| Sophos | `Troj/MSIL-TMU` |
+| Symantec | `ML.Attribute.HighConfidence` |
+| Tamiza | `Backdoor:MSIL/NjRAT.A` |
+| Tencent | `Trojan.Msil.Bladabindi.16009413` |
+| Trapmine | `malicious.moderate.ml.score` |
+| TrellixENS | `GenericRXKJ-UU!1D8897AB1271` |
+| TrendMicro-HouseCall | `Trojan.Win32.VSX.PE04CAV` |
+| VBA32 | `Trojan.MSIL.Bladabindi.Heur` |
+| VIPRE | `Gen:Heur.MSIL.Krypt.!cdmip!.2` |
+| Varist | `W32/Bladabindi.HK.gen!Eldorado` |
+| VirIT | `Trojan.Win32.MSIL_Heur.A` |
+| ZoneAlarm | `Troj/MSIL-TMU` |
+| huorong | `Trojan/MSIL.Agent.q` |
 
 ### [0cedfa83d196e95c42e7…](https://bazaar.abuse.ch/sample/0cedfa83d196e95c42e73855e847d3f890937b06690ebaee3ea26c7c65b05c1c/) ⭐ **WOCHEN-SAMPLE**
 
@@ -354,69 +383,61 @@ Dieser Run hat **100 neue Samples** gefunden (von 100 geprüft).
 
 ## Top Tags
 
-- **elf** (47×)
-- **apk** (35×)
-- **TAJAPPS** (35×)
-- **honeypot** (30×)
-- **GhostBatRAT** (29×)
-- **cowrie** (25×)
-- **signed** (25×)
-- **Mirai** (24×)
-- **ssh** (23×)
-- **vshell** (7×)
-- **Prometei** (6×)
-- **BTMOBRAT** (4×)
-- **exe** (4×)
-- **browser-extension** (3×)
-- **js** (3×)
+- **elf** (49×)
+- **Mirai** (36×)
+- **apk** (30×)
+- **TAJAPPS** (30×)
+- **Torii** (25×)
+- **GhostBatRAT** (20×)
+- **signed** (20×)
+- **exe** (16×)
+- **honeypot** (13×)
+- **cowrie** (10×)
+- **ssh** (10×)
+- **RatHat** (8×)
+- **mirai** (7×)
+- **Vidar** (6×)
+- **njrat** (5×)
 
 ## Änderungen – 24h-Vergleich
 
-- ↑ **unbekannt** +18 (47→65)
-- ↓ **Mirai** -15 (38→23)
-- ↑ **Prometei** +3 (3→6)
-- neu: **WannaCry** (2)
-- ↑ **RevStealer** +1 (1→2)
-- neu: **Adware ( 00533fc61 )** (1)
-- neu: **ELF:Downloader-BP [Trj]** (1)
-- weg: **njrat** (war 6)
+- ↑ **Mirai** +9 (34→43)
+- neu: **RemusStealer** (1)
+- weg: **Prometei** (war 4)
 
 ## Änderungen – 7d-Vergleich
 
-- ↑ **unbekannt** +13 (52→65)
-- ↓ **Mirai** -11 (34→23)
-- ↑ **Prometei** +2 (4→6)
-- neu: **WannaCry** (2)
-- neu: **RevStealer** (2)
-- neu: **Adware ( 00533fc61 )** (1)
-- neu: **Hajime** (1)
-- neu: **ELF:Downloader-BP [Trj]** (1)
-- weg: **njrat** (war 2)
+- ↓ **unbekannt** -1 (52→51)
+- ↑ **Mirai** +9 (34→43)
+- ↑ **njrat** +3 (2→5)
+- neu: **RemusStealer** (1)
+- neu: **RevStealer** (1)
+- weg: **Prometei** (war 4)
 - weg: **Snowlight** (war 2)
 
 ## Statistik
 
 | Kennzahl | Wert |
 |----------|------|
-| Ø Dateigröße | 9.665 MB |
-| σ Dateigröße | 20.364 MB |
-| Ø Risiko-Score | 68.8/100 |
-| Ø Klassifikations-Konfidenz | 69.7% |
-| Samples mit VT | 4/101 |
-| Samples mit MITRE | 24/101 |
-| Eindeutige Familien | 8 |
+| Ø Dateigröße | 12.215 MB |
+| σ Dateigröße | 22.699 MB |
+| Ø Risiko-Score | 73.4/100 |
+| Ø Klassifikations-Konfidenz | 76.6% |
+| Samples mit VT | 3/101 |
+| Samples mit MITRE | 55/101 |
+| Eindeutige Familien | 5 |
 | Eindeutige Tags | 35 |
-| Unbekannte Familien | 2 (2.0%) |
+| Unbekannte Familien | 3 (3.0%) |
 
 ## Neueste Samples
 
 | Zeit (UTC) | SHA256 | Typ | Familie | Score | VT-Rate | Erkennungsqualität | Land |
 |-----------|--------|-----|---------|-------|---------|-------------------|------|
-| 11:56 | [ae52aac29409…](https://bazaar.abuse.ch/sample/ae52aac29409416e8a44a72e981e5f13a965d8a0bcb9de901123b0003febd3ba/) | `apk` | unbekannt | 81.2 | – | – | 🇺🇸US |
-| 11:56 | [c02212ca54e0…](https://bazaar.abuse.ch/sample/c02212ca54e0ee853c5adaa1112deedc66a7ae9cda00b6d1d1871faf5d2c025b/) | `elf` | unbekannt | 43.3 | – | – | 🇺🇸US |
-| 11:56 | [322b85188955…](https://bazaar.abuse.ch/sample/322b851889558bf8a8e3a09047d91d1aba915a5aa0cf6ee6a50bb903b3d05156/) | `apk` | unbekannt | 81.2 | – | – | 🇺🇸US |
-| 11:55 | [c79ab6e38141…](https://bazaar.abuse.ch/sample/c79ab6e38141641478eae6e797667dfcbf292936fdb2e2cabd602bb8ac49cd45/) | `apk` | unbekannt | 81.2 | – | – | 🇺🇸US |
-| 11:55 | [bc9a254718cf…](https://bazaar.abuse.ch/sample/bc9a254718cf86a266f54fc72893453e36308c273bc05652a85432d4410a10e9/) | `elf` | unbekannt | 43.3 | – | – | 🇺🇸US |
+| 19:43 | [30170380b947…](https://bazaar.abuse.ch/sample/30170380b947f8ccfd8468c2e4d176ef6d24c19f3e9b8aac43429f63d8d1087f/) | `doc` | unbekannt | 39.1 | – | – | 🌐HU |
+| 19:41 | [4debac4c0f7b…](https://bazaar.abuse.ch/sample/4debac4c0f7bbf38054f631cd4a9c651493e349c777c08b94ba9a8ea25a76af4/) | `elf` | Mirai | 84.5 | – | – | 🇩🇪DE |
+| 19:37 | [a294bfe07a9b…](https://bazaar.abuse.ch/sample/a294bfe07a9bd7992fed96e4ef4de42d0c127eea3d550ad7ec436f7d170ee866/) | `elf` | Mirai | 84.4 | – | – | 🇩🇪DE |
+| 19:37 | [0aeca6cb680b…](https://bazaar.abuse.ch/sample/0aeca6cb680b1216ecd874118d690ffd66651c7d156c67e7826aaa62f13e659c/) | `elf` | Mirai | 84.4 | – | – | 🇩🇪DE |
+| 19:36 | [1921d1f6c974…](https://bazaar.abuse.ch/sample/1921d1f6c9748df007b7a96af91f6817334a7edf5be1306ff83cc4306095ad6e/) | `elf` | Mirai | 84.4 | – | – | 🇩🇪DE |
 
 ---
-*Daten: [MalwareBazaar](https://bazaar.abuse.ch) × [VirusTotal](https://virustotal.com) — 31.12.2026 12:00 UTC*
+*Daten: [MalwareBazaar](https://bazaar.abuse.ch) × [VirusTotal](https://virustotal.com) — 31.12.2026 19:46 UTC*
